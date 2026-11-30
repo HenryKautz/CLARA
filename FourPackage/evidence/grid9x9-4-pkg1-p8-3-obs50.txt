@@ -1,0 +1,13 @@
+;; grid9x9-4-pkg1-p8-3: the first 6 of the 12 actions of goals/grid9x9-4-pkg1-p8-3.answer
+;; (50%, rounded up), a plan for (at pkg1 p8-3) by tt-open-wbo-inc-Glucose4_1 (EvalMaxSAT_bin did not prove an optimum).
+;; True hypothesis: at-pkg1-p8-3.  Each action is pinned to its time step;
+;; ONE (and ...) form, for recognize.sh --evidence-kind fifo.
+;; Written by scripts/plan-goals.py.
+
+(and
+  (occurs (drive truck2 p7-2 p7-3) 1)
+  (occurs (drive truck2 p7-3 p7-4) 2)
+  (occurs (drive truck2 p7-4 p7-5) 3)
+  (occurs (drive truck2 p7-5 p7-6) 4)
+  (occurs (drive truck2 p7-6 p7-7) 5)
+  (occurs (drive truck2 p7-7 p8-7) 6))

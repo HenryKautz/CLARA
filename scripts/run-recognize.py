@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """run-recognize.py --family F [--methods max-term,sharpsat-td,mc-sat] [--limit 1800]
+                   [--no-stop-rule] [--dry-run]
 
 Marginal plan recognition over family F's evidence with FiFO's recognize.sh:
 the posterior of each HYPOTHESIS only (the disjuncts of the goal of
@@ -15,15 +16,22 @@ per-hypothesis baseline.  One run = one evidence file and one --counter:
 
 Evidence (pinned, --evidence-kind fifo): evidence/<problem>-none.txt (no
 observations: one run per problem; under the per-hypothesis baseline its
-posterior is the prior), evidence/<goal>-obs25.txt and -obs100.txt (the first
-25% / all of the actions of the goal's plan; the true hypothesis is the goal's).
+posterior is the prior), evidence/<goal>-obs<P>.txt for P in
+common.EVIDENCE_FRACTIONS (25, 50, 75, 100: the first P% of the actions of the
+goal's plan, rounded up; the true hypothesis is the goal's).
 
 Each run gets --limit seconds of wall time as a whole (its process tree is then
 killed), and recognize.sh gets --timeout and --planner-timeout LIMIT.
 
 STOP RULE, per method: sizes go smallest first; when a run of a method times
 out or runs out of memory at size s, its runs still going at s or larger are
-killed (status "killed") and none is started at s or larger.
+killed (status "killed") and none is started at s or larger.  --no-stop-rule
+turns it off: every run is attempted, and a timeout or memout affects no other
+run.  Each record says which (stop_rule: true / false).
+
+A rerun with a longer --limit retries every run that timed out, ran out of
+memory or was killed under a shorter one; ok, error and nomix runs are never
+repeated.  --dry-run prints what a run would make, per size and method.
 
 Planning runs at the same time (plan-goals.py): a size's runs start once
 plans.jsonl says that size is settled; the script ends when planning has ended
@@ -32,14 +40,14 @@ error is not repeated, nor one that timed out at this limit or longer, and the
 stop rule is rebuilt from the records.
 
 Record: evidence, problem, size, true_goal (null for none), n_obs, evidence_pct
-(0, 25, 100), method, horizon, status (ok / error / timeout / memout / killed /
+(0, 25, 50, 75, 100), method, stop_rule, horizon, status (ok / error / timeout / memout / killed /
 nomix -- MC-SAT's chain never sampled some hypothesis without the evidence, so
 P(h|T) is estimated 0 and the posterior is undefined; FiFO refuses it),
 wall_s, cpu_s, peak_rss_mb, posterior {hyp: p}, argmax (ties kept), correct,
 tie_size, score (1/tie_size if correct else 0), c_O / c_notO (max-term), the
 sampler's diagnostic lines (mc-sat), and the log tail of a failure.
 """
-import argparse, glob, json, os, re, shutil, time
+import argparse, collections, glob, json, os, re, shutil, sys, time
 import common as C
 
 ap = argparse.ArgumentParser()
@@ -50,6 +58,10 @@ ap.add_argument("--jobs", type=int, default=12)
 ap.add_argument("--reserve-gb", type=float, default=24.0)
 ap.add_argument("--min-free-gb", type=float, default=6.0)
 ap.add_argument("--poll", type=float, default=60, help="seconds between looks at the plans")
+ap.add_argument("--no-stop-rule", action="store_true",
+                help="attempt every run: a timeout or memout stops nothing else")
+ap.add_argument("--dry-run", action="store_true",
+                help="print the runs that would be made, per size and method, and exit")
 A = ap.parse_args()
 
 FAM = C.Family(A.family)
@@ -78,6 +90,9 @@ def jobs_for_size(size):
         for h in FAM.hypotheses(p):
             for pct in C.EVIDENCE_FRACTIONS:
                 ev = f"evidence/{h.goal}-obs{pct}.txt"
+                if not os.path.exists(FAM.path(ev)):
+                    sys.exit(f"{FAM.name}: {ev} is missing (planning settled before the {pct}% "
+                             f"fraction existed): run scripts/write-evidence.py --family {FAM.name}")
                 n = len(re.findall(r"\(occurs ", open(FAM.path(ev)).read()))
                 evs.append((ev, h.name, pct, n))
         for ev, true, pct, n in evs:
@@ -123,7 +138,7 @@ def parse_summary(path):
 
 def finish(job, status):
     run = job.run
-    rec = dict(job.d, **run.base_record())
+    rec = dict(job.d, **run.base_record(), stop_rule=not A.no_stop_rule)
     out = run.output()
     summary = os.path.join(job.work, "out", "summary.tsv")
     if status == "ok":
@@ -171,10 +186,21 @@ def main():
     finished |= {(r["evidence"], r["method"]) for r in recs
                  if r["status"] in ("timeout", "memout") and r["limit_s"] >= A.limit}
     stopped = {}
-    for r in recs:
-        if r["status"] in ("timeout", "memout") and r["limit_s"] >= A.limit:
-            stopped[r["method"]] = min(stopped.get(r["method"], 99), r["size"])
-    C.say(f"{FAM.name}: methods {METHODS}, limit {A.limit:g}s, {A.jobs} jobs; stopped: {stopped}")
+    if not A.no_stop_rule:
+        for r in recs:
+            if r["status"] in ("timeout", "memout") and r["limit_s"] >= A.limit:
+                stopped[r["method"]] = min(stopped.get(r["method"], 99), r["size"])
+    C.say(f"{FAM.name}: methods {METHODS}, limit {A.limit:g}s, {A.jobs} jobs, "
+          f"stop rule {'off' if A.no_stop_rule else 'on'}; stopped: {stopped}")
+    if A.dry_run:
+        settled, ended = plan_state()
+        todo = [d for s in sorted(settled) for d in jobs_for_size(s)
+                if (d["evidence"], d["method"]) not in finished
+                and d["size"] < stopped.get(d["method"], 99)]
+        for (s, m), n in sorted(collections.Counter((d["size"], d["method"]) for d in todo).items()):
+            C.say(f"  {s}x{s} {m:11s} {n} runs")
+        C.say(f"{len(todo)} runs to make; planning {'ended' if ended else 'NOT ended'}")
+        return
     loaded, pending, running = set(), [], []
     reserve, min_free = A.reserve_gb * 2**30, A.min_free_gb * 2**30
     last_look = 0
@@ -225,7 +251,7 @@ def main():
                 continue
             running.remove(j)
             record(rec)
-            if rec["status"] in ("timeout", "memout"):
+            if rec["status"] in ("timeout", "memout") and not A.no_stop_rule:
                 m, s = j.method, j.size
                 if s < stopped.get(m, 99):
                     stopped[m] = s

@@ -54,7 +54,7 @@ FAMILIES = {
                                           "--destinations", "3", "--require", "some"]),
 }
 DOMAIN_NAME = "clara-logistics"
-EVIDENCE_FRACTIONS = (25, 100)     # percent of the plan's actions; plus "none"
+EVIDENCE_FRACTIONS = (25, 50, 75, 100)   # percent of the plan's actions; plus "none"
 
 TT = "tt-open-wbo-inc-Glucose4_1"
 EVAL = "EvalMaxSAT_bin"
@@ -229,6 +229,37 @@ def answer_horizon(answer):
 
 def evidence_count(n_actions, pct):
     return max(1, math.ceil(n_actions * pct / 100))
+
+
+def evidence_source(plan_from):
+    """How a goal's evidence file names the solver of the plan it was cut from."""
+    return EVAL if plan_from == "eval" else TT + " (EvalMaxSAT_bin did not prove an optimum)"
+
+
+def evidence_text(hyp, answer, source, pct):
+    """The evidence file of a goal at pct% of its plan's actions: one (and ...)
+    of (occurs action slice), the first ceil(pct%) actions in time order."""
+    acts = plan_actions(answer)
+    k = evidence_count(len(acts), pct)
+    head = [f";; {hyp.goal}: {'all' if pct == 100 else f'the first {k}'} of the {len(acts)} actions"
+            f" of goals/{hyp.goal}.answer",
+            f";; ({pct}%, rounded up), a plan for {hyp.formula()} by {source}.",
+            f";; True hypothesis: {hyp.name}.  Each action is pinned to its time step;",
+            ";; ONE (and ...) form, for recognize.sh --evidence-kind fifo.",
+            ";; Written by scripts/plan-goals.py.", "", "(and"]
+    return "\n".join(head) + "\n" + "\n".join(f"  (occurs {a} {s})" for s, a in acts[:k]) + ")\n", k
+
+
+def write_evidence(fam, hyp, answer, source):
+    """Write evidence/<goal>-obs<pct>.txt for every pct in EVIDENCE_FRACTIONS;
+    return (number of plan actions, {pct: actions observed})."""
+    os.makedirs(fam.path("evidence"), exist_ok=True)
+    ks = {}
+    for pct in EVIDENCE_FRACTIONS:
+        text, ks[pct] = evidence_text(hyp, answer, source, pct)
+        with open(fam.path("evidence", f"{hyp.goal}-obs{pct}.txt"), "w") as f:
+            f.write(text)
+    return len(plan_actions(answer)), ks
 
 
 # --- the environment and processes -------------------------------------------

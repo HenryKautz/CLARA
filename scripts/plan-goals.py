@@ -29,8 +29,9 @@ recognition problem.
 Evidence, pinned to time steps, ONE (and ...) form each (recognize.sh
 --evidence-kind fifo):
   evidence/<problem>-none.txt        (and) -- no observations
-  evidence/<goal>-obs25.txt          the plan's first ceil(25%) of its actions
-  evidence/<goal>-obs100.txt         all of the plan's actions
+  evidence/<goal>-obs<P>.txt         the plan's first ceil(P%) of its actions, for
+                                     P in common.EVIDENCE_FRACTIONS (25, 50, 75,
+                                     100); obs100 is all of them
 "Actions", not time steps: the plan's actions sorted by step, the first K taken.
 
 recognition/<problem>.pddl: the goal as the disjunction of the hypotheses, its
@@ -130,24 +131,6 @@ def finish(task, status):
     return rec
 
 
-def write_evidence(problem, hyp, answer, source):
-    os.makedirs(FAM.path("evidence"), exist_ok=True)
-    acts = C.plan_actions(answer)
-    ks = {}
-    for pct in C.EVIDENCE_FRACTIONS:
-        k = C.evidence_count(len(acts), pct)
-        ks[pct] = k
-        head = [f";; {hyp.goal}: {'all' if pct == 100 else f'the first {k}'} of the {len(acts)} actions"
-                f" of goals/{hyp.goal}.answer",
-                f";; ({pct}%, rounded up), a plan for {hyp.formula()} by {source}.",
-                f";; True hypothesis: {hyp.name}.  Each action is pinned to its time step;",
-                ";; ONE (and ...) form, for recognize.sh --evidence-kind fifo.",
-                ";; Written by scripts/plan-goals.py.", "", "(and"]
-        with open(FAM.path("evidence", f"{hyp.goal}-obs{pct}.txt"), "w") as f:
-            f.write("\n".join(head) + "\n" + "\n".join(f"  (occurs {a} {s})" for s, a in acts[:k]) + ")\n")
-    return len(acts), ks
-
-
 def main():
     os.makedirs(FAM.results, exist_ok=True)
     os.makedirs(FAM.path("recognition"), exist_ok=True)
@@ -196,8 +179,8 @@ def main():
                 src = "eval" if ev else "tt"
                 rec = ev or tt
                 shutil.copy(FAM.path("goals", f"{h.goal}-{src}.answer"), FAM.path("goals", h.goal + ".answer"))
-                n, ks = write_evidence(p, h, FAM.path("goals", h.goal + ".answer"),
-                                       C.EVAL if ev else C.TT + " (EvalMaxSAT_bin did not prove an optimum)")
+                n, ks = C.write_evidence(FAM, h, FAM.path("goals", h.goal + ".answer"),
+                                         C.evidence_source(src))
                 record(dict(stage="goal", name=h.goal, problem=p, size=C.size_of(p),
                             hypothesis=h.name, plan_from=src, horizon=rec["horizon"], cost=rec["cost"],
                             tt_cost=tt["cost"], eval_cost=ev["cost"] if ev else None,
