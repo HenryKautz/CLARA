@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """summarize.py --family F -- markdown tables of F's results/*.jsonl.
 
-Planning: per size, goals planned by tt-open-wbo-inc, EvalMaxSAT runs that
-proved an optimum (and that failed or were killed), which plan the evidence came
-from, horizons, and how far tt's cost was above the proved optimum.
+Planning original disjunctive goal problems: per size, plans of each
+gridNxN-K.pddl by tt-open-wbo-inc and EvalMaxSAT (results/originals.jsonl).
+
+Planning with a single fixed goal: per size, the goal variants of
+results/plans.jsonl (made only to supply the evidence) -- goals planned by
+tt-open-wbo-inc, EvalMaxSAT runs that proved an optimum (and that did not),
+which plan the evidence came from, horizons, and how far tt's cost was above
+the proved optimum.
 
 Recognition: per size, evidence (none / 25% / 100%) and method, runs ok of
 those attempted, timeouts/memouts/killed, mean wall time of the ok runs, and
@@ -37,6 +42,30 @@ def mean(xs, fmt="{:.1f}"):
     return fmt.format(st.mean(xs)) if xs else "-"
 
 
+def dur(s):
+    s = int(s)
+    if s % 3600 == 0:
+        return f"{s // 3600} h"
+    if s % 60 == 0:
+        return f"{s // 60} min"
+    return f"{s} s"
+
+
+def limits(recs, key="limit_s"):
+    """The time limits the records were run with, e.g. "30 min" (or "30 min / 1 h")."""
+    vs = sorted({r[key] for r in recs if r.get(key)})
+    return " / ".join(dur(v) for v in vs) or "unrecorded"
+
+
+def caption(intro, terms):
+    """A table's caption: how it was made, then each column or abbreviation."""
+    flat = lambda s: " ".join(s.split())
+    print(flat(intro) + "\n")
+    for term, text in terms:
+        print(f"- **{term}**: {flat(text)}")
+    print()
+
+
 def table(head, rows):
     print("| " + " | ".join(head) + " |")
     print("|" + "---|" * len(head))
@@ -45,11 +74,11 @@ def table(head, rows):
     print()
 
 
-def planning():
+def single_goal():
     recs = FAM.load("plans.jsonl")
     if not recs:
         return
-    print(f"## {FAM.name}: planning\n")
+    print(f"## {FAM.name}: planning with a single fixed goal\n")
     tt = last_by([r for r in recs if r["stage"] == "tt"], lambda r: r["name"])
     ev = last_by([r for r in recs if r["stage"] == "eval"], lambda r: r["name"])
     goals = last_by([r for r in recs if r["stage"] == "goal"], lambda r: r["name"])
@@ -78,6 +107,35 @@ def planning():
     table(["size", "goals", "tt plans", "EvalMaxSAT proved", "EvalMaxSAT not",
            "evidence from tt", "problems ready", "mean H", "tt s", "EvalMaxSAT s",
            "tt above optimum (n, mean)"], rows)
+    caption(f"""
+Made by `scripts/plan-goals.py` only to generate the evidence for the
+recognition runs. Each problem is split into one single-goal problem per
+hypothesis (`goals/<goal>.pddl`, the hypothesis as its hard goal), planned by
+FiFO's `planner.sh` at its shortest horizon H, found with kissat, by both
+solvers. The evidence is cut from EvalMaxSAT's plan where it proved the
+optimum, else from tt's. Limits: {limits(tt + ev, "solver_limit_s")} per solver
+call, {limits(tt + ev)} per `planner.sh` run.""", [
+        ("goals", "single-goal problems at that size (problems × hypotheses)."),
+        ("tt", "tt-open-wbo-inc-Glucose4_1, an anytime solver; **tt plans**: "
+               "goals it planned."),
+        ("EvalMaxSAT proved", "goals for which EvalMaxSAT_bin (exact), at the "
+                              "same H, proved the optimum."),
+        ("EvalMaxSAT not", "its runs that did not, by status: timeout, memout, "
+                           "failed, or killed (stopped by the stop rule after a "
+                           "run of that solver failed by timeout or memory at "
+                           "this size or a smaller one). \"-\" = none."),
+        ("evidence from tt", "goals whose evidence was cut from tt's plan, for "
+                             "want of a proved EvalMaxSAT plan."),
+        ("problems ready", "problems all of whose goals were planned, so that "
+                           "their recognition problem was written."),
+        ("mean H", "the mean shortest horizon (number of time steps) of the "
+                   "goals."),
+        ("tt s, EvalMaxSAT s", "mean wall-clock seconds of a whole `planner.sh` "
+                               "run, over the plans found."),
+        ("tt above optimum (n, mean)", "of n goals with a proved optimum, how "
+                                       "many have a tt plan costing more, and "
+                                       "the mean excess cost over all n."),
+    ])
 
 
 def originals():
@@ -85,8 +143,8 @@ def originals():
     if not recs:
         return
     ks = sorted({r["longer"] for r in recs if r["stage"] in ("tt", "eval")})
-    print(f"## {FAM.name}: original problems (plan-originals.py, "
-          f"--longer {', '.join(map(str, ks))}{' -- MIXED windows' if len(ks) > 1 else ''})\n")
+    print(f"## {FAM.name}: planning original disjunctive goal problems"
+          f"{' (MIXED --longer windows)' if len(ks) > 1 else ''}\n")
     tt = last_by([r for r in recs if r["stage"] == "tt"], lambda r: r["name"])
     ev = last_by([r for r in recs if r["stage"] == "eval"], lambda r: r["name"])
     ck = last_by([r for r in recs if r["stage"] == "check"], lambda r: r["name"])
@@ -118,6 +176,39 @@ def originals():
     table(["size", "problems", "tt plans (not ok)", "EvalMaxSAT proved (not ok)", "mean H0",
            "tt kept H > H0 (n, mean +)", "EvalMaxSAT kept H > H0 (n, mean +)", "mean optimum",
            "tt s", "EvalMaxSAT s", "checks ok"], rows)
+    K = "/".join(map(str, ks))
+    caption(f"""
+Made by `scripts/plan-originals.py --longer {K}`. Each original problem
+`gridNxN-K.pddl` (its goal the disjunction of the hypotheses, no evidence) is
+planned by FiFO's `planner.sh` with two MaxSAT
+solvers. The shortest horizon at which any plan exists, H0, is found with
+kissat; each solver then minimises plan cost at every horizon H0..H0+{K}
+and keeps the cheapest plan. Limits:
+{limits(tt + ev, "solver_limit_s")} per solver call, {limits(tt + ev)} per
+`planner.sh` run.""", [
+        ("tt", "tt-open-wbo-inc-Glucose4_1, an anytime solver: its plan is the "
+               "best it found, not proved optimal."),
+        ("EvalMaxSAT", "EvalMaxSAT_bin, an exact solver. A run counts as proved "
+                       "only when it proved the optimum at every horizon H0..H0+" + K + "."),
+        ("(not ok)", "the runs that did not finish, by status: timeout, memout, "
+                     "failed, or killed (stopped by the stop rule after a run of "
+                     "that solver failed by timeout or memory at this size or a "
+                     "smaller one). \"-\" = none."),
+        ("H0", "the shortest horizon (number of time steps) at which any plan "
+               "exists. Mean over tt's plans."),
+        ("kept H > H0 (n, mean +)", "of n plans, how many have their cheapest plan "
+                                    "at a horizon H longer than H0, and how many "
+                                    "steps longer on average."),
+        ("mean optimum", "the mean cost of EvalMaxSAT's proved-optimal plans."),
+        ("tt s, EvalMaxSAT s", "mean wall-clock seconds of a whole `planner.sh` "
+                               "run (the horizon search and every cost "
+                               "minimisation), over the plans found."),
+        ("checks ok", "problems whose plans agree with the single-goal plans made "
+                      "to generate evidence (any of those also solves the "
+                      "original): H0 equals the smallest of their shortest "
+                      "horizons, and the proved optimum is no more than the "
+                      "cheapest of them within H0..H0+" + K + "."),
+    ])
 
 
 def recognition():
@@ -147,14 +238,52 @@ def recognition():
                              mean([r["wall_s"] for r in ok]), acc, ptrue, f"{1 / nh:.3f}"])
     table(["size", "evidence", "method", "ok", "not ok", "mean s (ok)", "accuracy",
            "mean P(true)", "chance"], rows)
+    caption(f"""
+FiFO's `recognize.sh` computes the posterior probability of each hypothesis
+given the evidence, on the recognition problem: the goal as the disjunction of
+the hypotheses, at the recognition horizon (the largest of the hypotheses'
+shortest horizons). Limit: {limits(runs)} per run. A method is not run at sizes
+larger than the first one where a run of it failed by timeout or memory.""", [
+        ("max-term", "Ramírez & Geffner's cost-based estimate: for each "
+                     "hypothesis, the cost of the cheapest plan achieving it that "
+                     "agrees with the observations and of the cheapest that does "
+                     "not, both by exact MaxSAT (EvalMaxSAT_bin)."),
+        ("sharpsat-td", "the exact posterior, by weighted model counting with "
+                        "SharpSAT-TD."),
+        ("mc-sat", "an estimate of the same posterior by MC-SAT sampling "
+                   "(WalkSAT)."),
+        ("evidence", "none = no observations (one run per problem). 25% = the "
+                     "first 25% of the actions (rounded up) of a plan for one "
+                     "hypothesis, each pinned to its time step; 100% = all of "
+                     "that plan's actions. With evidence there is one run per "
+                     "hypothesis of each problem, and the true hypothesis is the "
+                     "plan's goal. The plan is EvalMaxSAT's optimal single-goal "
+                     "plan where it proved one, else tt-open-wbo-inc's."),
+        ("ok", "runs that finished, of those started."),
+        ("not ok", "the others, by status: timeout; memout; error; nomix = "
+                   "MC-SAT's chain never sampled some hypothesis (a failed "
+                   "estimate, not a timeout); killed = stopped by the stop rule "
+                   "after a run of that method failed by timeout or memory at "
+                   "this size or a smaller one."),
+        ("mean s (ok)", "mean wall-clock seconds of a whole `recognize.sh` run, "
+                        "over the ok runs."),
+        ("accuracy", "mean score of the ok runs, a run scoring 1/k when the "
+                     "true hypothesis is one of k hypotheses tied for the "
+                     "highest posterior, else 0."),
+        ("mean P(true)", "mean posterior of the true hypothesis over the ok "
+                         "runs."),
+        ("chance", "1 / the number of hypotheses."),
+        ("-", "none, or not applicable (with no evidence there is no true "
+              "hypothesis)."),
+    ])
 
 
 def d4():
     recs = FAM.load("compile-d4.jsonl")
     if not recs:
         return
-    print(f"## {FAM.name}: d4 compilation (2-hour limit)\n")
     rs = last_by(recs, lambda r: r["instance"])
+    print(f"## {FAM.name}: d4 compilation ({limits(rs)} limit)\n")
     rows = []
     for s in FAM.sizes:
         x = [r for r in rs if r["size"] == s]
@@ -170,12 +299,36 @@ def d4():
                      mean([r.get("circuit_bytes", 0) / 2**20 for r in ok])])
     table(["size", "compiled", "count verified", "not ok", "mean s", "mean d4 s",
            "mean nodes", "mean MB"], rows)
+    caption(f"""
+Each problem's evidence-free recognition theory (FiFO's symbolic CNF at the
+recognition horizon) is compiled by d4 into a d-DNNF circuit with
+`marginals.sh --solver d4 --project`, projected onto the action atoms, the
+final-slice goal atoms and the weighted atoms (proved exact by a Padoa check).
+Every evidence file is a set of unit literals over those actions, so one
+circuit answers them all by conditioning. Limit: {limits(rs)} per compilation.
+All means are over the compiled problems.""", [
+        ("compiled", "problems compiled, of the problems at that size."),
+        ("count verified", "circuits whose model count equals SharpSAT-TD's exact "
+                           "count of d4's input CNF. The other compiled circuits "
+                           "are unverified: the check did not finish within its "
+                           "limit (`compile-d4.py --verify-limit`, default 30 min). "
+                           "A circuit whose count differed would be discarded and "
+                           "compiled again."),
+        ("not ok", "by status: timeout; memout; error; wrong = the count still "
+                   "differed after the last attempt. \"-\" = none."),
+        ("mean s", "mean wall-clock seconds of the whole compilation (theory "
+                   "import, projection check, d4 and circuit import; not the "
+                   "count check)."),
+        ("mean d4 s", "d4 alone."),
+        ("mean nodes", "nodes in d4's circuit."),
+        ("mean MB", "size of the saved circuit file, in MiB."),
+    ])
 
 
 if __name__ == "__main__":
     print(f"# {FAM.name} results\n")
     print(f"Generated by scripts/summarize.py on {C.now()[:10]}.\n")
-    planning()
     originals()
+    single_goal()
     recognition()
     d4()
