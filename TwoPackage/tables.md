@@ -109,3 +109,23 @@ Each problem's evidence-free recognition theory (FiFO's symbolic CNF at the reco
 - **mean nodes**: nodes in d4's circuit.
 - **mean MB**: size of the saved circuit file, in MiB.
 
+## TwoPackage: summary, 25% evidence
+
+| size | max-term solved | max-term s | max-term P(true) | sharpsat-td solved | sharpsat-td s | sharpsat-td P(true) | mc-sat solved | mc-sat s | mc-sat P(true) | d4 compiled | d4 s | d4 MB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3x3 | 16/16 | 10.3 | 0.468 | 16/16 | 10.7 | 0.484 | 7/16 | 198.2 | 0.446 | 4/4 | 0.1 | 0.1 |
+| 4x4 | 16/16 | 33.4 | 0.405 | 0/16 | - | - | 0/16 | - | - | 4/4 | 7.7 | 4.8 |
+| 5x5 | 16/16 | 41.6 | 0.393 | 0/16 | - | - | 0/16 | - | - | 4/4 | 9.2 | 5.4 |
+| 6x6 | 16/16 | 149.1 | 0.393 | 0/16 | - | - | 0/16 | - | - | 4/4 | 440.3 | 198.1 |
+| 7x7 | 16/16 | 684.4 | 0.426 | 0/16 | - | - | 0/16 | - | - | 4/4 | 1665.2 | 606.4 |
+
+A summary of the recognition and d4 tables above, for recognition with 25% evidence: the first 25% of the actions (rounded up) of the plan for one hypothesis, pinned to their time steps, one instance per hypothesis of each problem. Each recognition method has three columns (solved, s, P(true)), and so does d4 (compiled, s, MB).
+
+- **solved**: recognition runs that finished (status ok), of all the 25%-evidence instances at that size; runs the stop rule killed or never started count as not solved.
+- **s**: mean wall-clock seconds of a whole `recognize.sh` run, over the solved runs.
+- **P(true)**: mean posterior of the true hypothesis, over the solved runs.
+- **d4 compiled**: problems whose evidence-free recognition theory d4 compiled, of the problems at that size. One circuit serves all of a problem's evidence files, 25% included, so d4 is counted per problem, not per instance.
+- **d4 s**: mean seconds of d4 itself, over the compiled problems.
+- **d4 MB**: mean size of the saved circuit file, in MiB.
+- **-**: no solved runs, so no mean.
+
