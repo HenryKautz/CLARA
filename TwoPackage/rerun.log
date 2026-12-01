@@ -1,0 +1,604 @@
+16:18:52 TwoPackage: methods ['max-term', 'sharpsat-td', 'mc-sat'], limit 3600s, 12 jobs, stop rule off; stopped: {}
+16:18:52 size 3x3: 96 runs queued
+16:18:52 size 4x4: 163 runs queued
+16:18:52 size 5x5: 168 runs queued
+16:18:52 size 6x6: 168 runs queued
+16:18:52 size 7x7: 168 runs queued
+16:19:05 ok          10.9s max-term    grid3x3-1-pkg1-p1-3-obs50.txt  score=0.50
+16:19:05 ok           9.5s max-term    grid3x3-1-pkg1-p2-1-obs50.txt  score=1.00
+16:19:05 ok           8.6s max-term    grid3x3-1-pkg2-p1-1-obs50.txt  score=0.50
+16:19:08 ok          12.2s sharpsat-td grid3x3-1-pkg1-p1-3-obs50.txt  score=1.00
+16:19:08 ok          11.4s sharpsat-td grid3x3-1-pkg1-p2-1-obs50.txt  score=1.00
+16:19:08 ok          10.4s sharpsat-td grid3x3-1-pkg2-p1-1-obs50.txt  score=0.00
+16:19:08 ok           9.1s max-term    grid3x3-1-pkg2-p2-1-obs50.txt  score=0.50
+16:19:12 ok          10.4s sharpsat-td grid3x3-1-pkg2-p2-1-obs50.txt  score=1.00
+16:19:17 ok          12.1s max-term    grid3x3-2-pkg1-p1-2-obs50.txt  score=0.50
+16:19:17 ok          10.7s sharpsat-td grid3x3-2-pkg1-p1-2-obs50.txt  score=1.00
+16:19:20 ok          10.7s sharpsat-td grid3x3-2-pkg1-p2-2-obs50.txt  score=1.00
+16:19:23 ok          11.9s max-term    grid3x3-2-pkg1-p2-2-obs50.txt  score=0.50
+16:19:23 ok          11.2s max-term    grid3x3-2-pkg2-p1-2-obs50.txt  score=0.50
+16:19:28 ok          10.4s sharpsat-td grid3x3-2-pkg2-p1-2-obs50.txt  score=1.00
+16:19:30 ok          12.6s max-term    grid3x3-2-pkg2-p2-2-obs50.txt  score=0.00
+16:19:35 ok          10.4s sharpsat-td grid3x3-2-pkg2-p2-2-obs50.txt  score=0.00
+16:19:35 ok          10.5s max-term    grid3x3-3-pkg1-p2-3-obs50.txt  score=0.50
+16:19:42 ok          11.4s sharpsat-td grid3x3-3-pkg1-p2-3-obs50.txt  score=0.50
+16:19:46 ok          10.4s max-term    grid3x3-3-pkg1-p3-2-obs50.txt  score=0.50
+16:19:53 ok          10.3s sharpsat-td grid3x3-3-pkg1-p3-2-obs50.txt  score=0.50
+16:19:58 ok          10.6s max-term    grid3x3-3-pkg2-p2-1-obs50.txt  score=1.00
+16:20:08 ok          10.4s sharpsat-td grid3x3-3-pkg2-p2-1-obs50.txt  score=1.00
+16:20:19 ok          10.2s max-term    grid3x3-3-pkg2-p3-2-obs50.txt  score=0.50
+16:21:03 ok         126.1s mc-sat      grid3x3-1-pkg2-p1-1-obs50.txt  score=1.00
+16:21:11 ok         132.7s mc-sat      grid3x3-1-pkg2-p2-1-obs50.txt  score=0.00
+16:21:14 nomix      139.0s mc-sat      grid3x3-1-pkg1-p1-3-obs50.txt
+16:21:14 nomix      139.0s mc-sat      grid3x3-1-pkg1-p2-1-obs50.txt
+16:21:14 ok          10.2s sharpsat-td grid3x3-3-pkg2-p3-2-obs50.txt  score=0.00
+16:21:23 ok          10.6s max-term    grid3x3-4-pkg1-p2-1-obs50.txt  score=0.50
+16:21:26 ok          10.3s sharpsat-td grid3x3-4-pkg1-p2-1-obs50.txt  score=1.00
+16:21:26 ok          10.6s max-term    grid3x3-4-pkg1-p2-2-obs50.txt  score=0.50
+16:21:37 ok          10.3s sharpsat-td grid3x3-4-pkg1-p2-2-obs50.txt  score=0.00
+16:21:37 ok          10.1s max-term    grid3x3-4-pkg2-p2-2-obs50.txt  score=0.00
+16:21:49 ok          10.2s sharpsat-td grid3x3-4-pkg2-p2-2-obs50.txt  score=0.00
+16:21:59 ok          10.1s max-term    grid3x3-4-pkg2-p3-3-obs50.txt  score=0.50
+16:22:06 ok         179.8s mc-sat      grid3x3-2-pkg1-p1-2-obs50.txt  score=1.00
+16:22:17 ok          10.2s sharpsat-td grid3x3-4-pkg2-p3-3-obs50.txt  score=1.00
+16:22:19 ok         189.9s mc-sat      grid3x3-2-pkg1-p2-2-obs50.txt  score=0.00
+16:22:22 nomix      187.0s mc-sat      grid3x3-2-pkg2-p1-2-obs50.txt
+16:22:26 ok           7.7s max-term    grid3x3-1-pkg1-p1-3-obs75.txt  score=1.00
+16:22:31 nomix      189.9s mc-sat      grid3x3-2-pkg2-p2-2-obs50.txt
+16:22:33 nomix      183.3s mc-sat      grid3x3-3-pkg1-p2-3-obs50.txt
+16:22:33 ok          10.0s sharpsat-td grid3x3-1-pkg1-p1-3-obs75.txt  score=1.00
+16:22:36 ok           7.6s max-term    grid3x3-1-pkg1-p2-1-obs75.txt  score=1.00
+16:22:41 nomix      184.1s mc-sat      grid3x3-3-pkg1-p3-2-obs50.txt
+16:22:44 ok           8.2s sharpsat-td grid3x3-1-pkg1-p2-1-obs75.txt  score=1.00
+16:22:44 ok           7.7s max-term    grid3x3-1-pkg2-p1-1-obs75.txt  score=1.00
+16:22:53 ok          10.2s sharpsat-td grid3x3-1-pkg2-p1-1-obs75.txt  score=1.00
+16:22:53 ok           7.8s max-term    grid3x3-1-pkg2-p2-1-obs75.txt  score=0.50
+16:23:00 ok         185.5s mc-sat      grid3x3-3-pkg2-p2-1-obs50.txt  score=1.00
+16:23:05 ok          10.1s sharpsat-td grid3x3-1-pkg2-p2-1-obs75.txt  score=1.00
+16:23:05 ok          11.1s max-term    grid3x3-2-pkg1-p1-2-obs75.txt  score=1.00
+16:23:16 ok          10.2s sharpsat-td grid3x3-2-pkg1-p1-2-obs75.txt  score=1.00
+16:23:18 ok          11.3s max-term    grid3x3-2-pkg1-p2-2-obs75.txt  score=0.50
+16:23:29 ok          10.1s sharpsat-td grid3x3-2-pkg1-p2-2-obs75.txt  score=0.00
+16:23:38 ok         196.8s mc-sat      grid3x3-3-pkg2-p3-2-obs50.txt  score=0.00
+16:23:40 ok          10.6s max-term    grid3x3-2-pkg2-p1-2-obs75.txt  score=1.00
+16:23:49 ok           7.9s sharpsat-td grid3x3-2-pkg2-p1-2-obs75.txt  score=1.00
+16:24:00 ok          10.2s max-term    grid3x3-2-pkg2-p2-2-obs75.txt  score=0.50
+16:24:10 ok         176.3s mc-sat      grid3x3-4-pkg1-p2-1-obs50.txt  score=1.00
+16:24:21 ok           9.9s sharpsat-td grid3x3-2-pkg2-p2-2-obs75.txt  score=0.00
+16:24:28 ok         128.0s mc-sat      grid3x3-1-pkg1-p1-3-obs75.txt  score=1.00
+16:24:30 ok         185.3s mc-sat      grid3x3-4-pkg1-p2-2-obs50.txt  score=0.00
+16:24:33 nomix      173.4s mc-sat      grid3x3-4-pkg2-p2-2-obs50.txt
+16:24:33 nomix      121.9s mc-sat      grid3x3-1-pkg1-p2-1-obs75.txt
+16:24:33 ok           9.2s max-term    grid3x3-3-pkg1-p2-3-obs75.txt  score=1.00
+16:24:40 ok         123.2s mc-sat      grid3x3-1-pkg2-p1-1-obs75.txt  score=1.00
+16:24:40 ok           8.2s sharpsat-td grid3x3-3-pkg1-p2-3-obs75.txt  score=1.00
+16:24:43 ok          10.4s max-term    grid3x3-3-pkg1-p3-2-obs75.txt  score=1.00
+16:24:43 ok           8.2s sharpsat-td grid3x3-3-pkg1-p3-2-obs75.txt  score=1.00
+16:24:49 nomix      167.6s mc-sat      grid3x3-4-pkg2-p3-3-obs50.txt
+16:24:51 ok         124.5s mc-sat      grid3x3-1-pkg2-p2-1-obs75.txt  score=1.00
+16:24:51 ok          10.1s max-term    grid3x3-3-pkg2-p2-1-obs75.txt  score=1.00
+16:24:54 ok          10.4s sharpsat-td grid3x3-3-pkg2-p2-1-obs75.txt  score=1.00
+16:24:54 ok           9.9s max-term    grid3x3-3-pkg2-p3-2-obs75.txt  score=1.00
+16:25:03 ok          11.4s sharpsat-td grid3x3-3-pkg2-p3-2-obs75.txt  score=1.00
+16:25:03 ok          11.7s max-term    grid3x3-4-pkg1-p2-1-obs75.txt  score=1.00
+16:25:06 ok          10.2s sharpsat-td grid3x3-4-pkg1-p2-1-obs75.txt  score=1.00
+16:25:15 ok          10.7s max-term    grid3x3-4-pkg1-p2-2-obs75.txt  score=0.50
+16:25:18 ok          10.3s sharpsat-td grid3x3-4-pkg1-p2-2-obs75.txt  score=0.00
+16:25:26 ok          10.5s max-term    grid3x3-4-pkg2-p2-2-obs75.txt  score=0.50
+16:25:37 ok          10.2s sharpsat-td grid3x3-4-pkg2-p2-2-obs75.txt  score=0.00
+16:25:48 ok          10.2s max-term    grid3x3-4-pkg2-p3-3-obs75.txt  score=1.00
+16:25:54 ok         173.0s mc-sat      grid3x3-2-pkg1-p1-2-obs75.txt  score=1.00
+16:26:03 ok           8.5s sharpsat-td grid3x3-4-pkg2-p3-3-obs75.txt  score=1.00
+16:26:14 ok         177.5s mc-sat      grid3x3-2-pkg1-p2-2-obs75.txt  score=0.00
+16:26:31 nomix      172.5s mc-sat      grid3x3-2-pkg2-p1-2-obs75.txt
+16:26:56 nomix      175.5s mc-sat      grid3x3-2-pkg2-p2-2-obs75.txt
+16:27:17 nomix      167.8s mc-sat      grid3x3-3-pkg1-p2-3-obs75.txt
+16:27:21 nomix      166.6s mc-sat      grid3x3-3-pkg1-p3-2-obs75.txt
+16:27:34 ok         172.3s mc-sat      grid3x3-3-pkg2-p2-1-obs75.txt  score=1.00
+16:27:43 nomix      167.0s mc-sat      grid3x3-4-pkg1-p2-1-obs75.txt
+16:27:51 ok         182.3s mc-sat      grid3x3-3-pkg2-p3-2-obs75.txt  score=1.00
+16:28:00 ok         174.7s mc-sat      grid3x3-4-pkg1-p2-2-obs75.txt  score=0.00
+16:28:09 nomix      169.8s mc-sat      grid3x3-4-pkg2-p2-2-obs75.txt
+16:28:32 nomix      162.7s mc-sat      grid3x3-4-pkg2-p3-3-obs75.txt
+16:29:34 ok         100.9s sharpsat-td grid4x4-1-pkg2-p1-4-obs25.txt  score=1.00
+16:29:46 ok          97.5s sharpsat-td grid4x4-1-pkg2-p3-1-obs25.txt  score=0.00
+16:32:45 ok         327.8s sharpsat-td grid4x4-1-pkg1-p1-4-obs25.txt  score=0.00
+16:54:55 ok        1731.5s mc-sat      grid4x4-1-none.txt
+16:54:57 ok        1721.7s mc-sat      grid4x4-2-none.txt
+16:55:43 nomix     1726.7s mc-sat      grid4x4-1-pkg1-p1-4-obs25.txt
+16:56:00 nomix     1716.6s mc-sat      grid4x4-1-pkg1-p2-3-obs25.txt
+16:56:27 ok        1730.8s sharpsat-td grid4x4-1-pkg1-p2-3-obs25.txt  score=1.00
+16:56:33 nomix     1729.8s mc-sat      grid4x4-1-pkg2-p1-4-obs25.txt
+16:56:46 nomix     1725.7s mc-sat      grid4x4-1-pkg2-p3-1-obs25.txt
+16:57:23 ok          49.8s sharpsat-td grid4x4-3-pkg1-p1-3-obs25.txt  score=1.00
+16:57:46 ok        1753.5s mc-sat      grid4x4-2-pkg1-p2-1-obs25.txt  score=0.00
+16:58:15 ok          50.1s sharpsat-td grid4x4-3-pkg1-p3-3-obs25.txt  score=0.00
+16:58:42 nomix     1734.8s mc-sat      grid4x4-2-pkg1-p3-2-obs25.txt
+16:59:08 ok          51.2s sharpsat-td grid4x4-3-pkg2-p1-1-obs25.txt  score=1.00
+17:00:05 ok          57.0s sharpsat-td grid4x4-3-pkg2-p3-3-obs25.txt  score=0.00
+17:12:42 nomix      974.5s mc-sat      grid4x4-3-pkg1-p1-3-obs25.txt
+17:13:23 ok          41.3s sharpsat-td grid4x4-4-pkg1-p1-4-obs25.txt  score=1.00
+17:13:52 nomix     1025.6s mc-sat      grid4x4-3-pkg1-p3-3-obs25.txt
+17:14:34 ok          40.0s sharpsat-td grid4x4-4-pkg1-p3-3-obs25.txt  score=0.00
+17:14:43 nomix     1015.6s mc-sat      grid4x4-3-pkg2-p1-1-obs25.txt
+17:15:22 ok          39.2s sharpsat-td grid4x4-4-pkg2-p4-2-obs25.txt  score=1.00
+17:15:29 nomix     1005.1s mc-sat      grid4x4-3-pkg2-p3-3-obs25.txt
+17:16:08 ok          38.5s sharpsat-td grid4x4-4-pkg2-p4-4-obs25.txt  score=0.00
+17:16:35 ok         987.9s mc-sat      grid4x4-4-pkg1-p1-4-obs25.txt  score=1.00
+17:16:50 ok          40.7s max-term    grid4x4-1-pkg1-p1-4-obs50.txt  score=0.50
+17:18:31 ok          99.0s sharpsat-td grid4x4-1-pkg1-p1-4-obs50.txt  score=0.00
+17:19:16 ok          44.7s max-term    grid4x4-1-pkg1-p2-3-obs50.txt  score=0.50
+17:23:22 ok        1706.0s mc-sat      grid4x4-2-pkg2-p3-2-obs25.txt  score=0.00
+17:24:14 ok        1711.2s mc-sat      grid4x4-2-pkg2-p3-3-obs25.txt  score=1.00
+17:24:51 ok          36.0s max-term    grid4x4-1-pkg2-p1-4-obs50.txt  score=1.00
+17:25:02 ok          98.2s sharpsat-td grid4x4-1-pkg1-p2-3-obs50.txt  score=1.00
+17:26:36 timeout   3601.9s sharpsat-td grid4x4-2-none.txt
+17:26:38 ok          93.7s sharpsat-td grid4x4-1-pkg2-p1-4-obs50.txt  score=1.00
+17:27:18 ok          41.3s max-term    grid4x4-1-pkg2-p3-1-obs50.txt  score=0.50
+17:29:00 ok         100.7s sharpsat-td grid4x4-1-pkg2-p3-1-obs50.txt  score=0.00
+17:29:37 timeout   3600.1s sharpsat-td grid4x4-2-pkg1-p2-1-obs25.txt
+17:29:37 ok          35.1s max-term    grid4x4-2-pkg1-p2-1-obs50.txt  score=0.50
+17:30:37 ok        1031.7s mc-sat      grid4x4-4-pkg1-p3-3-obs25.txt  score=0.00
+17:31:18 ok          40.9s max-term    grid4x4-2-pkg1-p3-2-obs50.txt  score=0.50
+17:31:47 nomix     1031.9s mc-sat      grid4x4-4-pkg2-p4-2-obs25.txt
+17:32:29 nomix     1026.6s mc-sat      grid4x4-4-pkg2-p4-4-obs25.txt
+17:32:49 timeout   3601.1s sharpsat-td grid4x4-2-pkg1-p3-2-obs25.txt
+17:33:08 ok          38.2s max-term    grid4x4-2-pkg2-p3-2-obs50.txt  score=0.50
+17:45:31 nomix     1734.2s mc-sat      grid4x4-1-pkg1-p1-4-obs50.txt
+17:46:10 ok          38.0s max-term    grid4x4-2-pkg2-p3-3-obs50.txt  score=0.50
+17:48:13 nomix     1735.3s mc-sat      grid4x4-1-pkg1-p2-3-obs50.txt
+17:53:51 ok        1738.3s mc-sat      grid4x4-1-pkg2-p1-4-obs50.txt  score=0.00
+17:54:12 ok          20.5s max-term    grid4x4-3-pkg1-p1-3-obs50.txt  score=1.00
+17:55:01 timeout   3600.7s sharpsat-td grid4x4-2-pkg2-p3-2-obs25.txt
+17:55:38 nomix     1739.8s mc-sat      grid4x4-1-pkg2-p3-1-obs50.txt
+17:55:59 ok          20.4s max-term    grid4x4-3-pkg1-p3-3-obs50.txt  score=0.00
+17:56:05 timeout   3602.3s sharpsat-td grid4x4-2-pkg2-p3-3-obs25.txt
+17:57:01 ok         119.3s sharpsat-td grid4x4-3-pkg1-p1-3-obs50.txt  score=1.00
+17:57:26 ok          24.5s max-term    grid4x4-3-pkg2-p1-1-obs50.txt  score=1.00
+17:58:05 ok         120.1s sharpsat-td grid4x4-3-pkg1-p3-3-obs50.txt  score=0.00
+17:58:36 nomix     1739.6s mc-sat      grid4x4-2-pkg1-p2-1-obs50.txt
+17:59:01 ok          23.7s max-term    grid4x4-3-pkg2-p3-3-obs50.txt  score=0.50
+18:00:07 ok         120.3s sharpsat-td grid4x4-3-pkg2-p1-1-obs50.txt  score=1.00
+18:00:28 nomix     1748.9s mc-sat      grid4x4-2-pkg1-p3-2-obs50.txt
+18:00:47 ok          18.2s max-term    grid4x4-4-pkg1-p1-4-obs50.txt  score=1.00
+18:02:08 ok         119.7s sharpsat-td grid4x4-3-pkg2-p3-3-obs50.txt  score=0.00
+18:02:47 ok          38.5s sharpsat-td grid4x4-4-pkg1-p1-4-obs50.txt  score=1.00
+18:03:06 ok          18.6s max-term    grid4x4-4-pkg1-p3-3-obs50.txt  score=0.50
+18:04:24 ok        1894.7s mc-sat      grid4x4-2-pkg2-p3-2-obs50.txt  score=0.00
+18:05:06 ok          41.1s sharpsat-td grid4x4-4-pkg1-p3-3-obs50.txt  score=0.00
+18:05:27 ok          19.0s max-term    grid4x4-4-pkg2-p4-2-obs50.txt  score=0.50
+18:11:15 nomix     1022.5s mc-sat      grid4x4-3-pkg1-p1-3-obs50.txt
+18:11:56 ok          39.6s sharpsat-td grid4x4-4-pkg2-p4-2-obs50.txt  score=1.00
+18:12:17 ok          18.9s max-term    grid4x4-4-pkg2-p4-4-obs50.txt  score=0.50
+18:13:17 nomix     1036.6s mc-sat      grid4x4-3-pkg1-p3-3-obs50.txt
+18:13:57 ok          39.3s sharpsat-td grid4x4-4-pkg2-p4-4-obs50.txt  score=0.00
+18:14:13 nomix     1007.3s mc-sat      grid4x4-3-pkg2-p1-1-obs50.txt
+18:14:32 ok          34.6s max-term    grid4x4-1-pkg1-p1-4-obs75.txt  score=1.00
+18:15:32 ok        1762.2s mc-sat      grid4x4-2-pkg2-p3-3-obs50.txt  score=1.00
+18:16:08 ok          94.0s sharpsat-td grid4x4-1-pkg1-p1-4-obs75.txt  score=1.00
+18:16:10 nomix     1027.7s mc-sat      grid4x4-3-pkg2-p3-3-obs50.txt
+18:16:15 ok          40.5s max-term    grid4x4-1-pkg1-p2-3-obs75.txt  score=1.00
+18:16:46 ok          31.0s max-term    grid4x4-1-pkg2-p1-4-obs75.txt  score=1.00
+18:17:40 nomix     1010.4s mc-sat      grid4x4-4-pkg1-p1-4-obs50.txt
+18:17:46 ok          95.0s sharpsat-td grid4x4-1-pkg1-p2-3-obs75.txt  score=1.00
+18:18:24 ok          36.2s max-term    grid4x4-1-pkg2-p3-1-obs75.txt  score=0.50
+18:19:13 ok          92.3s sharpsat-td grid4x4-1-pkg2-p1-4-obs75.txt  score=1.00
+18:20:19 ok        1031.7s mc-sat      grid4x4-4-pkg1-p3-3-obs50.txt  score=0.00
+18:20:51 ok          95.4s sharpsat-td grid4x4-1-pkg2-p3-1-obs75.txt  score=0.00
+18:20:51 ok          30.8s max-term    grid4x4-2-pkg1-p2-1-obs75.txt  score=1.00
+18:22:36 nomix     1028.0s mc-sat      grid4x4-4-pkg2-p4-2-obs50.txt
+18:23:11 ok          34.5s max-term    grid4x4-2-pkg1-p3-2-obs75.txt  score=0.50
+18:29:42 timeout   3601.7s sharpsat-td grid4x4-2-pkg1-p2-1-obs50.txt
+18:29:42 nomix     1042.0s mc-sat      grid4x4-4-pkg2-p4-4-obs50.txt
+18:30:20 ok          37.0s max-term    grid4x4-2-pkg2-p3-2-obs75.txt  score=0.50
+18:31:52 timeout   3601.0s sharpsat-td grid4x4-2-pkg1-p3-2-obs50.txt
+18:33:11 timeout   3600.2s sharpsat-td grid4x4-2-pkg2-p3-2-obs50.txt
+18:33:44 ok          31.9s max-term    grid4x4-2-pkg2-p3-3-obs75.txt  score=1.00
+18:43:22 nomix     1746.4s mc-sat      grid4x4-1-pkg1-p1-4-obs75.txt
+18:44:59 nomix     1730.9s mc-sat      grid4x4-1-pkg1-p2-3-obs75.txt
+18:45:22 ok          21.3s max-term    grid4x4-3-pkg1-p1-3-obs75.txt  score=1.00
+18:45:47 nomix     1740.3s mc-sat      grid4x4-1-pkg2-p1-4-obs75.txt
+18:47:36 ok        1751.8s mc-sat      grid4x4-1-pkg2-p3-1-obs75.txt  score=1.00
+18:47:44 ok         117.6s sharpsat-td grid4x4-3-pkg1-p1-3-obs75.txt  score=1.00
+18:47:57 ok          20.6s max-term    grid4x4-3-pkg1-p3-3-obs75.txt  score=0.50
+18:48:17 timeout   3600.9s sharpsat-td grid4x4-2-pkg2-p3-3-obs50.txt
+18:48:40 ok          21.1s max-term    grid4x4-3-pkg2-p1-1-obs75.txt  score=1.00
+18:49:59 nomix     1747.6s mc-sat      grid4x4-2-pkg1-p2-1-obs75.txt
+18:49:59 ok         119.6s sharpsat-td grid4x4-3-pkg1-p3-3-obs75.txt  score=1.00
+18:50:22 ok          22.1s max-term    grid4x4-3-pkg2-p3-3-obs75.txt  score=1.00
+18:51:59 ok         119.7s sharpsat-td grid4x4-3-pkg2-p1-1-obs75.txt  score=1.00
+18:52:16 nomix     1743.5s mc-sat      grid4x4-2-pkg1-p3-2-obs75.txt
+18:52:35 ok          18.3s max-term    grid4x4-4-pkg1-p1-4-obs75.txt  score=1.00
+18:53:59 ok         119.0s sharpsat-td grid4x4-3-pkg2-p3-3-obs75.txt  score=1.00
+18:54:40 ok          39.5s sharpsat-td grid4x4-4-pkg1-p1-4-obs75.txt  score=1.00
+18:55:01 ok          19.7s max-term    grid4x4-4-pkg1-p3-3-obs75.txt  score=0.50
+18:59:28 ok        1747.7s mc-sat      grid4x4-2-pkg2-p3-2-obs75.txt  score=0.00
+19:00:10 ok          39.8s sharpsat-td grid4x4-4-pkg1-p3-3-obs75.txt  score=0.00
+19:00:29 ok          18.1s max-term    grid4x4-4-pkg2-p4-2-obs75.txt  score=1.00
+19:02:17 nomix     1015.0s mc-sat      grid4x4-3-pkg1-p1-3-obs75.txt
+19:02:49 nomix     1743.2s mc-sat      grid4x4-2-pkg2-p3-3-obs75.txt
+19:02:57 ok          38.4s sharpsat-td grid4x4-4-pkg2-p4-2-obs75.txt  score=1.00
+19:03:08 ok          18.1s max-term    grid4x4-4-pkg2-p4-4-obs75.txt  score=0.50
+19:03:47 ok          39.2s sharpsat-td grid4x4-4-pkg2-p4-4-obs75.txt  score=1.00
+19:04:29 nomix     1003.6s mc-sat      grid4x4-3-pkg1-p3-3-obs75.txt
+19:05:27 nomix     1006.2s mc-sat      grid4x4-3-pkg2-p1-1-obs75.txt
+19:06:04 ok          94.5s sharpsat-td grid4x4-1-pkg1-p1-4-obs100.txt  score=1.00
+19:07:06 ok        1002.0s mc-sat      grid4x4-3-pkg2-p3-3-obs75.txt  score=1.00
+19:07:39 ok          93.3s sharpsat-td grid4x4-1-pkg1-p2-3-obs100.txt  score=1.00
+19:09:12 ok          92.5s sharpsat-td grid4x4-1-pkg2-p1-4-obs100.txt  score=1.00
+19:09:19 ok        1003.4s mc-sat      grid4x4-4-pkg1-p1-4-obs75.txt  score=1.00
+19:10:53 ok          94.1s sharpsat-td grid4x4-1-pkg2-p3-1-obs100.txt  score=1.00
+19:11:57 ok        1014.5s mc-sat      grid4x4-4-pkg1-p3-3-obs75.txt  score=1.00
+19:17:44 nomix     1033.4s mc-sat      grid4x4-4-pkg2-p4-2-obs75.txt
+19:20:10 nomix     1031.6s mc-sat      grid4x4-4-pkg2-p4-4-obs75.txt
+19:20:54 timeout   3600.2s sharpsat-td grid4x4-2-pkg1-p2-1-obs75.txt
+19:29:46 timeout   3601.2s sharpsat-td grid4x4-2-pkg1-p3-2-obs75.txt
+19:31:55 timeout   3600.2s sharpsat-td grid4x4-2-pkg2-p3-2-obs75.txt
+19:32:51 nomix     1742.0s mc-sat      grid4x4-1-pkg1-p1-4-obs100.txt
+19:34:15 nomix     1726.3s mc-sat      grid4x4-1-pkg1-p2-3-obs100.txt
+19:35:50 nomix     1722.0s mc-sat      grid4x4-1-pkg2-p1-4-obs100.txt
+19:37:49 ok         117.3s sharpsat-td grid4x4-3-pkg1-p1-3-obs100.txt  score=1.00
+19:38:30 ok        1757.1s mc-sat      grid4x4-1-pkg2-p3-1-obs100.txt  score=1.00
+19:39:45 nomix     1730.8s mc-sat      grid4x4-2-pkg1-p2-1-obs100.txt
+19:40:30 ok         119.0s sharpsat-td grid4x4-3-pkg1-p3-3-obs100.txt  score=1.00
+19:42:31 ok         119.2s sharpsat-td grid4x4-3-pkg2-p1-1-obs100.txt  score=1.00
+19:43:26 timeout   3601.3s sharpsat-td grid4x4-2-pkg2-p3-3-obs75.txt
+19:45:27 ok         120.3s sharpsat-td grid4x4-3-pkg2-p3-3-obs100.txt  score=1.00
+19:46:52 nomix     1746.3s mc-sat      grid4x4-2-pkg1-p3-2-obs100.txt
+19:47:33 ok          40.0s sharpsat-td grid4x4-4-pkg1-p1-4-obs100.txt  score=1.00
+19:49:55 nomix     1740.1s mc-sat      grid4x4-2-pkg2-p3-2-obs100.txt
+19:50:37 ok          39.6s sharpsat-td grid4x4-4-pkg1-p3-3-obs100.txt  score=1.00
+19:50:53 nomix      996.7s mc-sat      grid4x4-3-pkg1-p1-3-obs100.txt
+19:51:33 ok          37.4s sharpsat-td grid4x4-4-pkg2-p4-2-obs100.txt  score=1.00
+19:54:27 nomix      998.1s mc-sat      grid4x4-3-pkg1-p3-3-obs100.txt
+19:55:07 ok          39.4s sharpsat-td grid4x4-4-pkg2-p4-4-obs100.txt  score=1.00
+19:56:25 nomix      999.5s mc-sat      grid4x4-3-pkg2-p1-1-obs100.txt
+19:56:38 ok          12.6s sharpsat-td grid5x5-1-none.txt
+19:59:18 ok        1005.5s mc-sat      grid4x4-3-pkg2-p3-3-obs100.txt  score=1.00
+20:00:57 ok        1741.8s mc-sat      grid4x4-2-pkg2-p3-3-obs100.txt  score=1.00
+20:02:05 ok         997.5s mc-sat      grid4x4-4-pkg1-p1-4-obs100.txt  score=1.00
+20:02:28 ok          21.5s sharpsat-td grid5x5-3-none.txt
+20:04:25 ok        1010.3s mc-sat      grid4x4-4-pkg1-p3-3-obs100.txt  score=1.00
+20:07:34 nomix     1015.6s mc-sat      grid4x4-4-pkg2-p4-2-obs100.txt
+20:08:34 nomix     1019.3s mc-sat      grid4x4-4-pkg2-p4-4-obs100.txt
+20:08:47 ok          12.3s sharpsat-td grid5x5-1-pkg1-p4-1-obs25.txt  score=0.00
+20:12:01 timeout   3600.5s sharpsat-td grid4x4-2-pkg1-p2-1-obs100.txt
+20:12:14 ok          12.3s sharpsat-td grid5x5-1-pkg1-p4-4-obs25.txt  score=1.00
+20:20:15 timeout   3601.7s sharpsat-td grid4x4-2-pkg1-p3-2-obs100.txt
+20:20:27 ok          12.4s sharpsat-td grid5x5-1-pkg2-p2-4-obs25.txt  score=0.00
+20:28:29 ok        2001.3s mc-sat      grid5x5-1-none.txt
+20:28:42 ok          12.2s sharpsat-td grid5x5-1-pkg2-p3-4-obs25.txt  score=0.00
+20:29:51 timeout   3601.6s sharpsat-td grid4x4-2-pkg2-p3-2-obs100.txt
+20:32:55 timeout   3601.2s sharpsat-td grid4x4-2-pkg2-p3-3-obs100.txt
+20:40:52 nomix     1997.3s mc-sat      grid5x5-1-pkg1-p4-1-obs25.txt
+20:41:46 nomix     1978.6s mc-sat      grid5x5-1-pkg1-p4-4-obs25.txt
+20:45:30 nomix     1995.9s mc-sat      grid5x5-1-pkg2-p2-4-obs25.txt
+20:53:28 ok        1979.6s mc-sat      grid5x5-1-pkg2-p3-4-obs25.txt  score=1.00
+20:53:38 ok        3420.0s mc-sat      grid5x5-2-none.txt
+20:59:22 timeout   3600.9s sharpsat-td grid5x5-2-none.txt
+21:01:02 timeout   3602.0s mc-sat      grid5x5-3-none.txt
+21:01:21 ok          18.9s sharpsat-td grid5x5-3-pkg1-p4-3-obs25.txt  score=1.00
+21:02:32 timeout   3601.1s mc-sat      grid5x5-4-none.txt
+21:02:51 ok          16.9s sharpsat-td grid5x5-3-pkg1-p4-4-obs25.txt  score=0.00
+21:04:29 timeout   3600.7s sharpsat-td grid5x5-4-none.txt
+21:04:52 ok          21.9s sharpsat-td grid5x5-3-pkg2-p1-5-obs25.txt  score=0.00
+21:25:43 ok        3420.4s mc-sat      grid5x5-2-pkg1-p1-1-obs25.txt  score=0.00
+21:26:04 ok          19.0s sharpsat-td grid5x5-3-pkg2-p4-4-obs25.txt  score=0.00
+21:29:55 timeout   3601.1s sharpsat-td grid5x5-2-pkg1-p1-1-obs25.txt
+21:30:08 ok        3431.6s mc-sat      grid5x5-2-pkg1-p4-2-obs25.txt  score=0.00
+21:38:40 ok        3412.2s mc-sat      grid5x5-2-pkg2-p5-3-obs25.txt  score=0.00
+21:40:57 timeout   3601.3s sharpsat-td grid5x5-2-pkg1-p4-2-obs25.txt
+21:42:05 error      728.9s sharpsat-td grid5x5-4-pkg1-p4-2-obs25.txt
+21:45:34 timeout   3600.6s sharpsat-td grid5x5-2-pkg2-p5-3-obs25.txt
+21:50:27 ok        3418.2s mc-sat      grid5x5-2-pkg2-p5-4-obs25.txt  score=0.00
+21:53:43 timeout   3601.4s sharpsat-td grid5x5-2-pkg2-p5-4-obs25.txt
+21:53:56 ok          12.5s max-term    grid5x5-1-pkg1-p4-1-obs50.txt  score=0.50
+21:59:27 timeout   3601.6s mc-sat      grid5x5-3-pkg1-p4-3-obs25.txt
+21:59:40 ok          12.1s sharpsat-td grid5x5-1-pkg1-p4-1-obs50.txt  score=0.00
+21:59:52 ok          12.0s max-term    grid5x5-1-pkg1-p4-4-obs50.txt  score=1.00
+22:01:26 timeout   3602.0s mc-sat      grid5x5-3-pkg1-p4-4-obs25.txt
+22:01:39 ok          12.1s sharpsat-td grid5x5-1-pkg1-p4-4-obs50.txt  score=1.00
+22:01:52 ok          12.5s max-term    grid5x5-1-pkg2-p2-4-obs50.txt  score=0.50
+22:02:55 timeout   3600.4s mc-sat      grid5x5-3-pkg2-p1-5-obs25.txt
+22:03:07 ok          11.9s sharpsat-td grid5x5-1-pkg2-p2-4-obs50.txt  score=1.00
+22:03:20 ok          12.3s max-term    grid5x5-1-pkg2-p3-4-obs50.txt  score=0.50
+22:04:56 timeout   3600.8s mc-sat      grid5x5-3-pkg2-p4-4-obs25.txt
+22:05:09 ok          12.0s sharpsat-td grid5x5-1-pkg2-p3-4-obs50.txt  score=0.00
+22:05:44 ok          33.3s max-term    grid5x5-2-pkg1-p1-1-obs50.txt  score=0.50
+22:26:08 timeout   3600.1s mc-sat      grid5x5-4-pkg1-p4-2-obs25.txt
+22:26:59 nomix     1983.3s mc-sat      grid5x5-1-pkg1-p4-1-obs50.txt
+22:27:35 ok          35.0s max-term    grid5x5-2-pkg1-p4-2-obs50.txt  score=0.50
+22:30:12 timeout   3600.7s mc-sat      grid5x5-4-pkg1-p4-5-obs25.txt
+22:32:54 ok        1980.0s mc-sat      grid5x5-1-pkg1-p4-4-obs50.txt  score=0.00
+22:33:31 ok          36.5s max-term    grid5x5-2-pkg2-p5-3-obs50.txt  score=0.50
+22:34:54 nomix     1982.0s mc-sat      grid5x5-1-pkg2-p2-4-obs50.txt
+22:36:20 ok        1978.3s mc-sat      grid5x5-1-pkg2-p3-4-obs50.txt  score=1.00
+22:37:02 ok          40.8s max-term    grid5x5-2-pkg2-p5-4-obs50.txt  score=0.50
+22:38:44 timeout   3600.3s sharpsat-td grid5x5-4-pkg1-p4-5-obs25.txt
+22:41:00 timeout   3600.3s mc-sat      grid5x5-4-pkg2-p1-5-obs25.txt
+22:41:36 ok          34.1s max-term    grid5x5-3-pkg1-p4-3-obs50.txt  score=0.50
+22:42:10 timeout   3601.6s sharpsat-td grid5x5-4-pkg2-p1-5-obs25.txt
+22:42:29 ok          17.0s sharpsat-td grid5x5-3-pkg1-p4-3-obs50.txt  score=1.00
+22:43:06 ok          36.4s max-term    grid5x5-3-pkg1-p4-4-obs50.txt  score=0.50
+22:45:37 timeout   3600.7s mc-sat      grid5x5-4-pkg2-p4-3-obs25.txt
+22:45:54 ok          16.5s sharpsat-td grid5x5-3-pkg1-p4-4-obs50.txt  score=0.00
+22:46:32 ok          36.5s max-term    grid5x5-3-pkg2-p1-5-obs50.txt  score=0.50
+22:50:31 timeout   3600.9s sharpsat-td grid5x5-4-pkg2-p4-3-obs25.txt
+22:50:50 ok          17.2s sharpsat-td grid5x5-3-pkg2-p1-5-obs50.txt  score=0.00
+22:51:29 ok          39.4s max-term    grid5x5-3-pkg2-p4-4-obs50.txt  score=0.50
+23:02:33 nomix     3406.9s mc-sat      grid5x5-2-pkg1-p1-1-obs50.txt
+23:02:50 ok          16.7s sharpsat-td grid5x5-3-pkg2-p4-4-obs50.txt  score=1.00
+23:03:54 ok          62.8s max-term    grid5x5-4-pkg1-p4-2-obs50.txt  score=0.50
+23:24:42 nomix     3425.7s mc-sat      grid5x5-2-pkg1-p4-2-obs50.txt
+23:26:12 timeout   3601.2s sharpsat-td grid5x5-2-pkg1-p1-1-obs50.txt
+23:27:28 ok          75.3s max-term    grid5x5-4-pkg1-p4-5-obs50.txt  score=0.50
+23:30:15 timeout   3600.7s sharpsat-td grid5x5-2-pkg1-p4-2-obs50.txt
+23:30:32 ok        3420.0s mc-sat      grid5x5-2-pkg2-p5-3-obs50.txt  score=0.00
+23:31:38 ok          65.2s max-term    grid5x5-4-pkg2-p1-5-obs50.txt  score=0.50
+23:33:42 ok        3398.0s mc-sat      grid5x5-2-pkg2-p5-4-obs50.txt  score=0.00
+23:34:57 timeout   3600.2s sharpsat-td grid5x5-2-pkg2-p5-3-obs50.txt
+23:36:03 ok          64.0s max-term    grid5x5-4-pkg2-p4-3-obs50.txt  score=0.50
+23:38:48 timeout   3601.8s sharpsat-td grid5x5-2-pkg2-p5-4-obs50.txt
+23:41:40 timeout   3601.3s mc-sat      grid5x5-3-pkg1-p4-3-obs50.txt
+23:41:53 ok          12.1s max-term    grid5x5-1-pkg1-p4-1-obs75.txt  score=1.00
+23:43:10 timeout   3600.8s mc-sat      grid5x5-3-pkg1-p4-4-obs50.txt
+23:43:23 ok          11.9s sharpsat-td grid5x5-1-pkg1-p4-1-obs75.txt  score=1.00
+23:43:36 ok          12.2s max-term    grid5x5-1-pkg1-p4-4-obs75.txt  score=1.00
+23:46:36 timeout   3600.8s mc-sat      grid5x5-3-pkg2-p1-5-obs50.txt
+23:46:46 ok           9.8s sharpsat-td grid5x5-1-pkg1-p4-4-obs75.txt  score=1.00
+23:46:59 ok          12.5s max-term    grid5x5-1-pkg2-p2-4-obs75.txt  score=1.00
+23:51:33 timeout   3600.8s mc-sat      grid5x5-3-pkg2-p4-4-obs50.txt
+23:51:44 ok           9.9s sharpsat-td grid5x5-1-pkg2-p2-4-obs75.txt  score=1.00
+23:51:57 ok          12.5s max-term    grid5x5-1-pkg2-p3-4-obs75.txt  score=0.50
+00:03:57 timeout   3600.5s mc-sat      grid5x5-4-pkg1-p4-2-obs50.txt
+00:04:10 ok          12.1s sharpsat-td grid5x5-1-pkg2-p3-4-obs75.txt  score=0.00
+00:04:41 ok          30.0s max-term    grid5x5-2-pkg1-p1-1-obs75.txt  score=1.00
+00:14:54 nomix     1981.2s mc-sat      grid5x5-1-pkg1-p4-1-obs75.txt
+00:16:19 nomix     1961.8s mc-sat      grid5x5-1-pkg1-p4-4-obs75.txt
+00:16:56 ok          35.8s max-term    grid5x5-2-pkg1-p4-2-obs75.txt  score=0.50
+00:19:49 nomix     1969.0s mc-sat      grid5x5-1-pkg2-p2-4-obs75.txt
+00:24:45 timeout   3600.1s sharpsat-td grid5x5-4-pkg1-p4-2-obs50.txt
+00:24:45 ok        1967.8s mc-sat      grid5x5-1-pkg2-p3-4-obs75.txt  score=1.00
+00:25:17 ok          31.7s max-term    grid5x5-2-pkg2-p5-3-obs75.txt  score=1.00
+00:27:32 timeout   3600.8s mc-sat      grid5x5-4-pkg1-p4-5-obs50.txt
+00:28:05 ok          33.1s max-term    grid5x5-2-pkg2-p5-4-obs75.txt  score=0.50
+00:30:20 timeout   3601.3s sharpsat-td grid5x5-4-pkg1-p4-5-obs50.txt
+00:31:43 timeout   3601.9s mc-sat      grid5x5-4-pkg2-p1-5-obs50.txt
+00:32:19 ok          33.5s max-term    grid5x5-3-pkg1-p4-3-obs75.txt  score=0.50
+00:33:46 timeout   3601.5s sharpsat-td grid5x5-4-pkg2-p1-5-obs50.txt
+00:34:03 ok          16.6s sharpsat-td grid5x5-3-pkg1-p4-3-obs75.txt  score=1.00
+00:34:37 ok          32.4s max-term    grid5x5-3-pkg1-p4-4-obs75.txt  score=0.50
+00:36:06 timeout   3600.1s mc-sat      grid5x5-4-pkg2-p4-3-obs50.txt
+00:36:23 ok          16.3s sharpsat-td grid5x5-3-pkg1-p4-4-obs75.txt  score=0.00
+00:36:56 ok          32.8s max-term    grid5x5-3-pkg2-p1-5-obs75.txt  score=0.50
+00:38:53 timeout   3601.1s sharpsat-td grid5x5-4-pkg2-p4-3-obs50.txt
+00:39:10 ok          16.4s sharpsat-td grid5x5-3-pkg2-p1-5-obs75.txt  score=0.00
+00:39:43 ok          32.4s max-term    grid5x5-3-pkg2-p4-4-obs75.txt  score=1.00
+01:01:46 nomix     3424.8s mc-sat      grid5x5-2-pkg1-p1-1-obs75.txt
+01:02:03 ok          16.3s sharpsat-td grid5x5-3-pkg2-p4-4-obs75.txt  score=1.00
+01:02:47 ok          41.7s max-term    grid5x5-4-pkg1-p4-2-obs75.txt  score=1.00
+01:13:59 nomix     3421.2s mc-sat      grid5x5-2-pkg1-p4-2-obs75.txt
+01:14:58 timeout   3600.3s sharpsat-td grid5x5-2-pkg1-p1-1-obs75.txt
+01:15:53 ok          54.4s max-term    grid5x5-4-pkg1-p4-5-obs75.txt  score=1.00
+01:19:52 timeout   3600.4s sharpsat-td grid5x5-2-pkg1-p4-2-obs75.txt
+01:21:25 ok        3397.2s mc-sat      grid5x5-2-pkg2-p5-3-obs75.txt  score=1.00
+01:22:23 ok          57.0s max-term    grid5x5-4-pkg2-p1-5-obs75.txt  score=1.00
+01:25:07 ok        3420.5s mc-sat      grid5x5-2-pkg2-p5-4-obs75.txt  score=1.00
+01:25:21 timeout   3600.5s sharpsat-td grid5x5-2-pkg2-p5-3-obs75.txt
+01:26:21 ok          58.8s max-term    grid5x5-4-pkg2-p4-3-obs75.txt  score=1.00
+01:30:23 timeout   3600.5s sharpsat-td grid5x5-2-pkg2-p5-4-obs75.txt
+01:32:24 timeout   3601.8s mc-sat      grid5x5-3-pkg1-p4-3-obs75.txt
+01:34:40 timeout   3600.7s mc-sat      grid5x5-3-pkg1-p4-4-obs75.txt
+01:34:53 ok          11.8s sharpsat-td grid5x5-1-pkg1-p4-1-obs100.txt  score=1.00
+01:37:00 timeout   3600.1s mc-sat      grid5x5-3-pkg2-p1-5-obs75.txt
+01:37:10 ok           9.7s sharpsat-td grid5x5-1-pkg1-p4-4-obs100.txt  score=1.00
+01:39:47 timeout   3601.4s mc-sat      grid5x5-3-pkg2-p4-4-obs75.txt
+01:39:58 ok           9.9s sharpsat-td grid5x5-1-pkg2-p2-4-obs100.txt  score=1.00
+02:02:51 timeout   3601.5s mc-sat      grid5x5-4-pkg1-p4-2-obs75.txt
+02:03:04 ok          11.8s sharpsat-td grid5x5-1-pkg2-p3-4-obs100.txt  score=1.00
+02:05:18 nomix     1973.5s mc-sat      grid5x5-1-pkg1-p4-1-obs100.txt
+02:07:27 nomix     1952.5s mc-sat      grid5x5-1-pkg1-p4-4-obs100.txt
+02:09:45 nomix     1954.1s mc-sat      grid5x5-1-pkg2-p2-4-obs100.txt
+02:12:38 ok        1957.8s mc-sat      grid5x5-1-pkg2-p3-4-obs100.txt  score=1.00
+02:14:03 timeout   3601.4s sharpsat-td grid5x5-4-pkg1-p4-2-obs75.txt
+02:15:57 timeout   3600.9s mc-sat      grid5x5-4-pkg1-p4-5-obs75.txt
+02:19:57 timeout   3601.2s sharpsat-td grid5x5-4-pkg1-p4-5-obs75.txt
+02:22:28 timeout   3602.0s mc-sat      grid5x5-4-pkg2-p1-5-obs75.txt
+02:25:11 timeout   3601.3s sharpsat-td grid5x5-4-pkg2-p1-5-obs75.txt
+02:25:26 ok          14.6s sharpsat-td grid5x5-3-pkg1-p4-3-obs100.txt  score=1.00
+02:26:25 timeout   3601.4s mc-sat      grid5x5-4-pkg2-p4-3-obs75.txt
+02:26:42 ok          16.4s sharpsat-td grid5x5-3-pkg1-p4-4-obs100.txt  score=1.00
+02:30:27 timeout   3600.3s sharpsat-td grid5x5-4-pkg2-p4-3-obs75.txt
+02:30:44 ok          16.6s sharpsat-td grid5x5-3-pkg2-p1-5-obs100.txt  score=1.00
+02:59:53 nomix     3408.4s mc-sat      grid5x5-2-pkg1-p1-1-obs100.txt
+03:00:10 ok          16.3s sharpsat-td grid5x5-3-pkg2-p4-4-obs100.txt  score=1.00
+03:04:21 nomix     3411.6s mc-sat      grid5x5-2-pkg1-p4-2-obs100.txt
+03:05:22 timeout   3600.8s sharpsat-td grid5x5-2-pkg1-p1-1-obs100.txt
+03:09:24 nomix     3406.2s mc-sat      grid5x5-2-pkg2-p5-3-obs100.txt
+03:09:50 timeout   3602.0s sharpsat-td grid5x5-2-pkg1-p4-2-obs100.txt
+03:12:53 ok        3414.9s mc-sat      grid5x5-2-pkg2-p5-4-obs100.txt  score=1.00
+03:14:08 timeout   3602.1s sharpsat-td grid5x5-2-pkg2-p5-3-obs100.txt
+03:20:00 timeout   3600.5s sharpsat-td grid5x5-2-pkg2-p5-4-obs100.txt
+03:22:31 timeout   3600.4s mc-sat      grid5x5-3-pkg1-p4-3-obs100.txt
+03:25:31 timeout   3601.9s mc-sat      grid5x5-3-pkg1-p4-4-obs100.txt
+03:26:46 timeout   3601.4s mc-sat      grid5x5-3-pkg2-p1-5-obs100.txt
+03:30:48 timeout   3600.4s mc-sat      grid5x5-3-pkg2-p4-4-obs100.txt
+04:00:14 timeout   3600.4s mc-sat      grid5x5-4-pkg1-p4-2-obs100.txt
+04:04:25 timeout   3601.3s sharpsat-td grid5x5-4-pkg1-p4-2-obs100.txt
+04:05:26 timeout   3601.3s mc-sat      grid5x5-4-pkg1-p4-5-obs100.txt
+04:09:29 timeout   3602.1s sharpsat-td grid5x5-4-pkg1-p4-5-obs100.txt
+04:09:55 timeout   3602.0s mc-sat      grid5x5-4-pkg2-p1-5-obs100.txt
+04:12:57 timeout   3600.9s sharpsat-td grid5x5-4-pkg2-p1-5-obs100.txt
+04:14:12 timeout   3600.9s mc-sat      grid5x5-4-pkg2-p4-3-obs100.txt
+04:20:04 timeout   3600.6s sharpsat-td grid5x5-4-pkg2-p4-3-obs100.txt
+04:22:35 timeout   3600.5s mc-sat      grid6x6-1-none.txt
+04:25:35 timeout   3600.4s sharpsat-td grid6x6-1-none.txt
+04:26:50 timeout   3600.3s mc-sat      grid6x6-2-none.txt
+04:30:51 timeout   3600.3s sharpsat-td grid6x6-2-none.txt
+05:00:18 timeout   3601.2s mc-sat      grid6x6-3-none.txt
+05:04:29 timeout   3600.8s sharpsat-td grid6x6-3-none.txt
+05:05:30 timeout   3600.7s mc-sat      grid6x6-4-none.txt
+05:09:33 timeout   3600.4s sharpsat-td grid6x6-4-none.txt
+05:09:59 timeout   3600.4s mc-sat      grid6x6-1-pkg1-p1-3-obs25.txt
+05:13:00 timeout   3600.2s sharpsat-td grid6x6-1-pkg1-p1-3-obs25.txt
+05:14:15 timeout   3600.1s mc-sat      grid6x6-1-pkg1-p6-2-obs25.txt
+05:20:09 timeout   3601.6s sharpsat-td grid6x6-1-pkg1-p6-2-obs25.txt
+05:22:39 timeout   3601.3s mc-sat      grid6x6-1-pkg2-p3-4-obs25.txt
+05:25:39 timeout   3601.1s sharpsat-td grid6x6-1-pkg2-p3-4-obs25.txt
+05:26:54 timeout   3600.9s mc-sat      grid6x6-1-pkg2-p6-1-obs25.txt
+05:30:55 timeout   3600.7s sharpsat-td grid6x6-1-pkg2-p6-1-obs25.txt
+06:00:22 timeout   3600.7s mc-sat      grid6x6-2-pkg1-p1-1-obs25.txt
+06:04:33 timeout   3600.7s sharpsat-td grid6x6-2-pkg1-p1-1-obs25.txt
+06:05:34 timeout   3600.7s mc-sat      grid6x6-2-pkg1-p2-5-obs25.txt
+06:09:36 timeout   3600.7s sharpsat-td grid6x6-2-pkg1-p2-5-obs25.txt
+06:10:03 timeout   3600.7s mc-sat      grid6x6-2-pkg2-p1-2-obs25.txt
+06:13:05 timeout   3600.8s sharpsat-td grid6x6-2-pkg2-p1-2-obs25.txt
+06:14:20 timeout   3601.3s mc-sat      grid6x6-2-pkg2-p4-4-obs25.txt
+06:20:13 timeout   3601.7s sharpsat-td grid6x6-2-pkg2-p4-4-obs25.txt
+06:22:44 timeout   3601.8s mc-sat      grid6x6-3-pkg1-p1-6-obs25.txt
+06:25:44 timeout   3602.0s sharpsat-td grid6x6-3-pkg1-p1-6-obs25.txt
+06:26:59 timeout   3602.1s mc-sat      grid6x6-3-pkg1-p5-6-obs25.txt
+06:31:00 timeout   3602.1s sharpsat-td grid6x6-3-pkg1-p5-6-obs25.txt
+07:00:25 timeout   3600.1s mc-sat      grid6x6-3-pkg2-p2-6-obs25.txt
+07:03:05 ok         159.4s max-term    grid6x6-1-pkg1-p1-3-obs50.txt  score=0.25
+07:04:37 timeout   3601.0s sharpsat-td grid6x6-3-pkg2-p2-6-obs25.txt
+07:05:38 timeout   3601.0s mc-sat      grid6x6-3-pkg2-p3-3-obs25.txt
+07:07:51 ok         132.7s max-term    grid6x6-1-pkg1-p6-2-obs50.txt  score=1.00
+07:09:41 timeout   3601.7s sharpsat-td grid6x6-3-pkg2-p3-3-obs25.txt
+07:10:07 timeout   3601.8s mc-sat      grid6x6-4-pkg1-p4-1-obs25.txt
+07:12:19 ok         130.9s max-term    grid6x6-1-pkg2-p3-4-obs50.txt  score=0.50
+07:13:10 timeout   3601.9s sharpsat-td grid6x6-4-pkg1-p4-1-obs25.txt
+07:14:25 timeout   3601.9s mc-sat      grid6x6-4-pkg1-p5-5-obs25.txt
+07:16:30 ok         123.4s max-term    grid6x6-1-pkg2-p6-1-obs50.txt  score=1.00
+07:20:17 timeout   3600.3s sharpsat-td grid6x6-4-pkg1-p5-5-obs25.txt
+07:21:54 error      522.6s sharpsat-td grid6x6-1-pkg2-p3-4-obs50.txt
+07:22:41 ok          46.0s max-term    grid6x6-2-pkg1-p1-1-obs50.txt  score=1.00
+07:22:49 timeout   3601.8s mc-sat      grid6x6-4-pkg2-p1-2-obs25.txt
+07:25:49 timeout   3601.8s sharpsat-td grid6x6-4-pkg2-p1-2-obs25.txt
+07:26:40 ok          50.7s max-term    grid6x6-2-pkg1-p2-5-obs50.txt  score=0.50
+07:27:02 timeout   3600.3s mc-sat      grid6x6-4-pkg2-p4-2-obs25.txt
+07:31:03 timeout   3600.3s sharpsat-td grid6x6-4-pkg2-p4-2-obs25.txt
+07:31:45 ok          40.9s max-term    grid6x6-2-pkg2-p1-2-obs50.txt  score=1.00
+08:03:08 timeout   3600.1s mc-sat      grid6x6-1-pkg1-p1-3-obs50.txt
+08:04:42 timeout   3602.0s sharpsat-td grid6x6-1-pkg1-p1-3-obs50.txt
+08:05:21 ok          39.0s max-term    grid6x6-2-pkg2-p4-4-obs50.txt  score=0.50
+08:07:56 timeout   3602.0s mc-sat      grid6x6-1-pkg1-p6-2-obs50.txt
+08:09:46 timeout   3601.9s sharpsat-td grid6x6-1-pkg1-p6-2-obs50.txt
+08:12:23 timeout   3601.3s mc-sat      grid6x6-1-pkg2-p3-4-obs50.txt
+08:14:12 ok         264.8s max-term    grid6x6-3-pkg1-p1-6-obs50.txt  score=0.50
+08:16:35 timeout   3601.7s mc-sat      grid6x6-1-pkg2-p6-1-obs50.txt
+08:20:12 ok         217.3s max-term    grid6x6-3-pkg1-p5-6-obs50.txt  score=0.50
+08:20:20 timeout   3600.2s sharpsat-td grid6x6-1-pkg2-p6-1-obs50.txt
+08:22:45 timeout   3600.3s mc-sat      grid6x6-2-pkg1-p1-1-obs50.txt
+08:22:53 timeout   3600.3s sharpsat-td grid6x6-2-pkg1-p1-1-obs50.txt
+08:26:26 ok         218.8s max-term    grid6x6-3-pkg2-p2-6-obs50.txt  score=0.25
+08:26:46 timeout   3602.0s mc-sat      grid6x6-2-pkg1-p2-5-obs50.txt
+08:27:08 timeout   3602.0s sharpsat-td grid6x6-2-pkg1-p2-5-obs50.txt
+08:30:55 ok         247.5s max-term    grid6x6-3-pkg2-p3-3-obs50.txt  score=0.25
+08:31:50 timeout   3601.8s mc-sat      grid6x6-2-pkg2-p1-2-obs50.txt
+08:32:43 ok          52.8s max-term    grid6x6-4-pkg1-p4-1-obs50.txt  score=0.00
+09:03:12 timeout   3600.5s sharpsat-td grid6x6-2-pkg2-p1-2-obs50.txt
+09:05:25 timeout   3600.2s mc-sat      grid6x6-2-pkg2-p4-4-obs50.txt
+09:06:22 ok          57.7s max-term    grid6x6-4-pkg1-p5-5-obs50.txt  score=1.00
+09:08:00 timeout   3600.7s sharpsat-td grid6x6-2-pkg2-p4-4-obs50.txt
+09:12:28 timeout   3601.4s mc-sat      grid6x6-3-pkg1-p1-6-obs50.txt
+09:13:30 ok          60.8s max-term    grid6x6-4-pkg2-p1-2-obs50.txt  score=1.00
+09:14:16 timeout   3600.9s sharpsat-td grid6x6-3-pkg1-p1-6-obs50.txt
+09:20:16 timeout   3600.3s mc-sat      grid6x6-3-pkg1-p5-6-obs50.txt
+09:20:23 timeout   3600.3s sharpsat-td grid6x6-3-pkg1-p5-6-obs50.txt
+09:21:15 ok          58.3s max-term    grid6x6-4-pkg2-p4-2-obs50.txt  score=0.50
+09:22:57 timeout   3601.3s mc-sat      grid6x6-3-pkg2-p2-6-obs50.txt
+09:25:08 ok         131.1s max-term    grid6x6-1-pkg1-p1-3-obs75.txt  score=1.00
+09:26:30 timeout   3601.0s sharpsat-td grid6x6-3-pkg2-p2-6-obs50.txt
+09:27:12 timeout   3601.5s mc-sat      grid6x6-3-pkg2-p3-3-obs50.txt
+09:29:11 ok         117.1s max-term    grid6x6-1-pkg1-p6-2-obs75.txt  score=1.00
+09:30:59 timeout   3601.2s sharpsat-td grid6x6-3-pkg2-p3-3-obs50.txt
+09:32:47 timeout   3600.7s mc-sat      grid6x6-4-pkg1-p4-1-obs50.txt
+09:34:56 ok         129.3s max-term    grid6x6-1-pkg2-p3-4-obs75.txt  score=0.50
+10:03:16 timeout   3600.8s sharpsat-td grid6x6-4-pkg1-p4-1-obs50.txt
+10:06:26 timeout   3600.2s mc-sat      grid6x6-4-pkg1-p5-5-obs50.txt
+10:08:03 timeout   3600.2s sharpsat-td grid6x6-4-pkg1-p5-5-obs50.txt
+10:08:22 ok         115.2s max-term    grid6x6-1-pkg2-p6-1-obs75.txt  score=1.00
+10:13:33 timeout   3600.1s mc-sat      grid6x6-4-pkg2-p1-2-obs50.txt
+10:14:21 timeout   3602.1s sharpsat-td grid6x6-4-pkg2-p1-2-obs50.txt
+10:14:21 ok          45.1s max-term    grid6x6-2-pkg1-p1-1-obs75.txt  score=1.00
+10:20:27 timeout   3600.9s mc-sat      grid6x6-4-pkg2-p4-2-obs50.txt
+10:21:11 ok          42.0s max-term    grid6x6-2-pkg1-p2-5-obs75.txt  score=1.00
+10:21:19 timeout   3600.5s sharpsat-td grid6x6-4-pkg2-p4-2-obs50.txt
+10:25:13 timeout   3602.0s mc-sat      grid6x6-1-pkg1-p1-3-obs75.txt
+10:25:53 ok          38.2s max-term    grid6x6-2-pkg2-p1-2-obs75.txt  score=1.00
+10:26:33 timeout   3600.4s sharpsat-td grid6x6-1-pkg1-p1-3-obs75.txt
+10:29:16 timeout   3602.0s mc-sat      grid6x6-1-pkg1-p6-2-obs75.txt
+10:30:04 ok          45.7s max-term    grid6x6-2-pkg2-p4-4-obs75.txt  score=0.50
+10:31:03 timeout   3600.6s sharpsat-td grid6x6-1-pkg1-p6-2-obs75.txt
+10:35:00 timeout   3600.2s mc-sat      grid6x6-1-pkg2-p3-4-obs75.txt
+10:39:04 ok         243.1s max-term    grid6x6-3-pkg1-p1-6-obs75.txt  score=0.50
+11:03:20 timeout   3600.9s sharpsat-td grid6x6-1-pkg2-p3-4-obs75.txt
+11:08:08 timeout   3601.6s mc-sat      grid6x6-1-pkg2-p6-1-obs75.txt
+11:08:26 timeout   3600.7s sharpsat-td grid6x6-1-pkg2-p6-1-obs75.txt
+11:12:32 ok         262.1s max-term    grid6x6-3-pkg1-p5-6-obs75.txt  score=1.00
+11:14:26 timeout   3602.0s mc-sat      grid6x6-2-pkg1-p1-1-obs75.txt
+11:14:30 timeout   3604.7s sharpsat-td grid6x6-2-pkg1-p1-1-obs75.txt
+11:18:51 ok         259.8s max-term    grid6x6-3-pkg2-p2-6-obs75.txt  score=1.00
+11:21:16 timeout   3601.5s mc-sat      grid6x6-2-pkg1-p2-5-obs75.txt
+11:21:23 timeout   3601.6s sharpsat-td grid6x6-2-pkg1-p2-5-obs75.txt
+11:24:46 ok         209.3s max-term    grid6x6-3-pkg2-p3-3-obs75.txt  score=0.50
+11:25:58 timeout   3601.8s mc-sat      grid6x6-2-pkg2-p1-2-obs75.txt
+11:26:38 timeout   3601.9s sharpsat-td grid6x6-2-pkg2-p1-2-obs75.txt
+11:26:53 ok          54.0s max-term    grid6x6-4-pkg1-p4-1-obs75.txt  score=1.00
+11:30:09 timeout   3602.0s mc-sat      grid6x6-2-pkg2-p4-4-obs75.txt
+11:31:06 timeout   3600.1s sharpsat-td grid6x6-2-pkg2-p4-4-obs75.txt
+11:31:06 ok          53.0s max-term    grid6x6-4-pkg1-p5-5-obs75.txt  score=1.00
+11:39:07 timeout   3600.3s mc-sat      grid6x6-3-pkg1-p1-6-obs75.txt
+11:39:59 ok          50.0s max-term    grid6x6-4-pkg2-p1-2-obs75.txt  score=1.00
+12:03:25 timeout   3601.8s sharpsat-td grid6x6-3-pkg1-p1-6-obs75.txt
+12:08:29 timeout   3600.2s mc-sat      grid6x6-3-pkg1-p5-6-obs75.txt
+12:09:33 ok          62.9s max-term    grid6x6-4-pkg2-p4-2-obs75.txt  score=0.50
+12:12:37 timeout   3601.8s sharpsat-td grid6x6-3-pkg1-p5-6-obs75.txt
+12:14:33 timeout   3600.2s mc-sat      grid6x6-3-pkg2-p2-6-obs75.txt
+12:18:55 timeout   3601.3s sharpsat-td grid6x6-3-pkg2-p2-6-obs75.txt
+12:21:28 timeout   3601.7s mc-sat      grid6x6-3-pkg2-p3-3-obs75.txt
+12:24:50 timeout   3600.6s sharpsat-td grid6x6-3-pkg2-p3-3-obs75.txt
+12:26:42 timeout   3601.1s mc-sat      grid6x6-4-pkg1-p4-1-obs75.txt
+12:26:56 timeout   3600.1s sharpsat-td grid6x6-4-pkg1-p4-1-obs75.txt
+12:31:09 timeout   3600.4s mc-sat      grid6x6-4-pkg1-p5-5-obs75.txt
+12:31:13 timeout   3603.0s sharpsat-td grid6x6-4-pkg1-p5-5-obs75.txt
+12:40:03 timeout   3600.7s mc-sat      grid6x6-4-pkg2-p1-2-obs75.txt
+13:03:28 timeout   3600.6s sharpsat-td grid6x6-4-pkg2-p1-2-obs75.txt
+13:09:37 timeout   3600.2s mc-sat      grid6x6-4-pkg2-p4-2-obs75.txt
+13:12:40 timeout   3600.2s sharpsat-td grid6x6-4-pkg2-p4-2-obs75.txt
+13:14:37 timeout   3600.1s mc-sat      grid6x6-1-pkg1-p1-3-obs100.txt
+13:18:58 timeout   3600.1s sharpsat-td grid6x6-1-pkg1-p1-3-obs100.txt
+13:21:31 timeout   3600.1s mc-sat      grid6x6-1-pkg1-p6-2-obs100.txt
+13:24:53 timeout   3600.1s sharpsat-td grid6x6-1-pkg1-p6-2-obs100.txt
+13:26:46 timeout   3600.2s mc-sat      grid6x6-1-pkg2-p3-4-obs100.txt
+13:26:59 timeout   3600.1s sharpsat-td grid6x6-1-pkg2-p3-4-obs100.txt
+13:31:17 timeout   3601.3s mc-sat      grid6x6-1-pkg2-p6-1-obs100.txt
+13:31:20 timeout   3603.9s sharpsat-td grid6x6-1-pkg2-p6-1-obs100.txt
+13:40:06 timeout   3600.3s mc-sat      grid6x6-2-pkg1-p1-1-obs100.txt
+14:03:32 timeout   3600.6s sharpsat-td grid6x6-2-pkg1-p1-1-obs100.txt
+14:09:40 timeout   3600.5s mc-sat      grid6x6-2-pkg1-p2-5-obs100.txt
+14:12:44 timeout   3600.5s sharpsat-td grid6x6-2-pkg1-p2-5-obs100.txt
+14:14:40 timeout   3600.6s mc-sat      grid6x6-2-pkg2-p1-2-obs100.txt
+14:19:02 timeout   3600.7s sharpsat-td grid6x6-2-pkg2-p1-2-obs100.txt
+14:21:35 timeout   3600.8s mc-sat      grid6x6-2-pkg2-p4-4-obs100.txt
+14:24:57 timeout   3600.8s sharpsat-td grid6x6-2-pkg2-p4-4-obs100.txt
+14:26:50 timeout   3600.8s mc-sat      grid6x6-3-pkg1-p1-6-obs100.txt
+14:27:03 timeout   3600.9s sharpsat-td grid6x6-3-pkg1-p1-6-obs100.txt
+14:31:25 timeout   3601.8s mc-sat      grid6x6-3-pkg1-p5-6-obs100.txt
+14:31:28 timeout   3604.4s sharpsat-td grid6x6-3-pkg1-p5-6-obs100.txt
+14:40:10 timeout   3600.8s mc-sat      grid6x6-3-pkg2-p2-6-obs100.txt
+15:03:36 timeout   3600.9s sharpsat-td grid6x6-3-pkg2-p2-6-obs100.txt
+15:09:44 timeout   3601.0s mc-sat      grid6x6-3-pkg2-p3-3-obs100.txt
+15:12:48 timeout   3600.9s sharpsat-td grid6x6-3-pkg2-p3-3-obs100.txt
+15:14:44 timeout   3600.9s mc-sat      grid6x6-4-pkg1-p4-1-obs100.txt
+15:19:06 timeout   3600.7s sharpsat-td grid6x6-4-pkg1-p4-1-obs100.txt
+15:21:39 timeout   3600.7s mc-sat      grid6x6-4-pkg1-p5-5-obs100.txt
+15:25:01 timeout   3600.7s sharpsat-td grid6x6-4-pkg1-p5-5-obs100.txt
+15:26:53 timeout   3600.7s mc-sat      grid6x6-4-pkg2-p1-2-obs100.txt
+15:27:07 timeout   3600.7s sharpsat-td grid6x6-4-pkg2-p1-2-obs100.txt
+15:31:33 timeout   3601.7s mc-sat      grid6x6-4-pkg2-p4-2-obs100.txt
+15:31:36 timeout   3604.3s sharpsat-td grid6x6-4-pkg2-p4-2-obs100.txt
+15:40:14 timeout   3600.8s mc-sat      grid7x7-1-none.txt
+16:01:26 ok        2539.4s sharpsat-td grid7x7-3-none.txt
+16:03:41 timeout   3601.6s sharpsat-td grid7x7-1-none.txt
