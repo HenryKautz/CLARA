@@ -1,3 +1,5 @@
 === 2026-11-30 16:18:52 rerun ThreePackage on bigcat04, scratch /tmp/clara-7035498
 16:18:52 ThreePackage: 48 goals; 192 evidence files unchanged, 0 new, 0 would change, 0 goals without a plan file
 16:18:52 wrote 0 files
+=== 2026-12-02 02:23:45 run-recognize exit 0
+=== 2026-12-02 02:23:45 done
