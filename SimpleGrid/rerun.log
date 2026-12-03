@@ -1129,3 +1129,349 @@
 16:16:35 timeout   3600.7s sharpsat-td grid9x9-2-truck1-p3-9-obs100.txt
 16:24:45 timeout   3601.1s mc-sat      grid9x9-2-truck1-p4-8-obs100.txt
 16:24:51 timeout   3600.9s sharpsat-td grid9x9-2-truck1-p4-8-obs100.txt
+16:37:29 timeout   3601.9s mc-sat      grid9x9-2-truck1-p6-6-obs100.txt
+16:40:04 timeout   3601.1s sharpsat-td grid9x9-2-truck1-p6-6-obs100.txt
+16:48:18 timeout   3600.4s mc-sat      grid9x9-2-truck1-p6-9-obs100.txt
+16:50:08 timeout   3600.2s sharpsat-td grid9x9-2-truck1-p6-9-obs100.txt
+17:00:21 timeout   3601.6s mc-sat      grid9x9-2-truck1-p7-9-obs100.txt
+17:00:43 timeout   3601.6s sharpsat-td grid9x9-2-truck1-p7-9-obs100.txt
+17:09:34 timeout   3601.4s mc-sat      grid9x9-2-truck1-p8-5-obs100.txt
+17:10:02 timeout   3601.4s sharpsat-td grid9x9-2-truck1-p8-5-obs100.txt
+17:16:05 timeout   3601.6s mc-sat      grid9x9-2-truck1-p8-9-obs100.txt
+17:16:40 timeout   3601.6s sharpsat-td grid9x9-2-truck1-p8-9-obs100.txt
+17:24:50 timeout   3601.5s mc-sat      grid9x9-2-truck1-p9-6-obs100.txt
+17:24:55 timeout   3601.6s sharpsat-td grid9x9-2-truck1-p9-6-obs100.txt
+17:37:33 timeout   3601.5s mc-sat      grid9x9-3-truck1-p4-9-obs100.txt
+17:40:08 timeout   3601.5s sharpsat-td grid9x9-3-truck1-p4-9-obs100.txt
+17:48:23 timeout   3601.6s mc-sat      grid9x9-3-truck1-p5-9-obs100.txt
+17:50:12 timeout   3601.6s sharpsat-td grid9x9-3-truck1-p5-9-obs100.txt
+18:00:25 timeout   3601.6s mc-sat      grid9x9-3-truck1-p7-8-obs100.txt
+18:00:47 timeout   3601.5s sharpsat-td grid9x9-3-truck1-p7-8-obs100.txt
+18:09:38 timeout   3601.5s mc-sat      grid9x9-3-truck1-p7-9-obs100.txt
+18:10:06 timeout   3601.5s sharpsat-td grid9x9-3-truck1-p7-9-obs100.txt
+18:16:10 timeout   3601.5s mc-sat      grid9x9-3-truck1-p8-4-obs100.txt
+18:16:44 timeout   3601.4s sharpsat-td grid9x9-3-truck1-p8-4-obs100.txt
+18:24:54 timeout   3601.5s mc-sat      grid9x9-3-truck1-p8-7-obs100.txt
+18:25:00 timeout   3601.5s sharpsat-td grid9x9-3-truck1-p8-7-obs100.txt
+18:37:37 timeout   3600.1s mc-sat      grid9x9-3-truck1-p9-4-obs100.txt
+18:40:12 timeout   3600.2s sharpsat-td grid9x9-3-truck1-p9-4-obs100.txt
+18:48:26 timeout   3600.3s mc-sat      grid9x9-3-truck1-p9-8-obs100.txt
+18:50:16 timeout   3600.3s sharpsat-td grid9x9-3-truck1-p9-8-obs100.txt
+19:00:29 timeout   3601.1s mc-sat      grid9x9-4-truck1-p7-6-obs100.txt
+19:00:52 timeout   3601.2s sharpsat-td grid9x9-4-truck1-p7-6-obs100.txt
+19:09:43 timeout   3601.6s mc-sat      grid9x9-4-truck1-p7-9-obs100.txt
+19:10:11 timeout   3601.7s sharpsat-td grid9x9-4-truck1-p7-9-obs100.txt
+19:16:15 timeout   3601.7s mc-sat      grid9x9-4-truck1-p8-4-obs100.txt
+19:16:49 timeout   3601.8s sharpsat-td grid9x9-4-truck1-p8-4-obs100.txt
+19:24:59 timeout   3601.7s mc-sat      grid9x9-4-truck1-p8-6-obs100.txt
+19:25:05 timeout   3601.7s sharpsat-td grid9x9-4-truck1-p8-6-obs100.txt
+19:37:41 timeout   3601.1s mc-sat      grid9x9-4-truck1-p8-9-obs100.txt
+19:40:16 timeout   3601.1s sharpsat-td grid9x9-4-truck1-p8-9-obs100.txt
+19:48:30 timeout   3600.9s mc-sat      grid9x9-4-truck1-p9-3-obs100.txt
+19:50:20 timeout   3600.9s sharpsat-td grid9x9-4-truck1-p9-3-obs100.txt
+20:00:33 timeout   3600.1s mc-sat      grid9x9-4-truck1-p9-7-obs100.txt
+20:00:55 timeout   3600.0s sharpsat-td grid9x9-4-truck1-p9-7-obs100.txt
+20:09:48 timeout   3601.7s mc-sat      grid9x9-4-truck1-p9-8-obs100.txt
+20:10:16 timeout   3601.6s sharpsat-td grid9x9-4-truck1-p9-8-obs100.txt
+20:16:19 timeout   3601.6s mc-sat      grid10x10-1-none.txt
+20:16:54 timeout   3601.6s sharpsat-td grid10x10-1-none.txt
+20:25:04 timeout   3601.6s mc-sat      grid10x10-2-none.txt
+20:25:10 timeout   3601.6s sharpsat-td grid10x10-2-none.txt
+20:37:45 timeout   3601.6s mc-sat      grid10x10-3-none.txt
+20:40:20 timeout   3601.6s sharpsat-td grid10x10-3-none.txt
+20:48:35 timeout   3601.7s mc-sat      grid10x10-4-none.txt
+20:50:25 timeout   3601.7s sharpsat-td grid10x10-4-none.txt
+21:00:37 timeout   3601.7s mc-sat      grid10x10-1-truck1-p10-3-obs25.txt
+21:00:59 timeout   3601.7s sharpsat-td grid10x10-1-truck1-p10-3-obs25.txt
+21:09:53 timeout   3601.7s mc-sat      grid10x10-1-truck1-p10-4-obs25.txt
+21:10:21 timeout   3601.8s sharpsat-td grid10x10-1-truck1-p10-4-obs25.txt
+21:16:24 timeout   3601.8s mc-sat      grid10x10-1-truck1-p10-5-obs25.txt
+21:16:59 timeout   3601.8s sharpsat-td grid10x10-1-truck1-p10-5-obs25.txt
+21:25:09 timeout   3601.8s mc-sat      grid10x10-1-truck1-p10-9-obs25.txt
+21:25:14 timeout   3601.8s sharpsat-td grid10x10-1-truck1-p10-9-obs25.txt
+21:37:50 timeout   3601.7s mc-sat      grid10x10-1-truck1-p5-8-obs25.txt
+21:40:25 timeout   3601.8s sharpsat-td grid10x10-1-truck1-p5-8-obs25.txt
+21:48:40 timeout   3601.8s mc-sat      grid10x10-1-truck1-p8-7-obs25.txt
+21:50:30 timeout   3601.8s sharpsat-td grid10x10-1-truck1-p8-7-obs25.txt
+22:00:42 timeout   3601.8s mc-sat      grid10x10-1-truck1-p8-9-obs25.txt
+22:01:04 timeout   3601.9s sharpsat-td grid10x10-1-truck1-p8-9-obs25.txt
+22:09:58 timeout   3601.8s mc-sat      grid10x10-1-truck1-p9-4-obs25.txt
+22:10:26 timeout   3601.9s sharpsat-td grid10x10-1-truck1-p9-4-obs25.txt
+22:16:29 timeout   3601.9s mc-sat      grid10x10-1-truck1-p9-6-obs25.txt
+22:17:04 timeout   3601.9s sharpsat-td grid10x10-1-truck1-p9-6-obs25.txt
+22:25:14 timeout   3601.9s mc-sat      grid10x10-2-truck1-p10-3-obs25.txt
+22:25:19 timeout   3601.9s sharpsat-td grid10x10-2-truck1-p10-3-obs25.txt
+22:37:55 timeout   3601.9s mc-sat      grid10x10-2-truck1-p10-5-obs25.txt
+22:40:30 timeout   3602.0s sharpsat-td grid10x10-2-truck1-p10-5-obs25.txt
+22:48:45 timeout   3601.9s mc-sat      grid10x10-2-truck1-p3-10-obs25.txt
+22:50:35 timeout   3602.0s sharpsat-td grid10x10-2-truck1-p3-10-obs25.txt
+23:00:46 timeout   3600.2s mc-sat      grid10x10-2-truck1-p6-10-obs25.txt
+23:01:08 timeout   3600.2s sharpsat-td grid10x10-2-truck1-p6-10-obs25.txt
+23:10:01 timeout   3600.1s mc-sat      grid10x10-2-truck1-p7-8-obs25.txt
+23:10:29 timeout   3600.1s sharpsat-td grid10x10-2-truck1-p7-8-obs25.txt
+23:16:34 timeout   3602.1s mc-sat      grid10x10-2-truck1-p7-9-obs25.txt
+23:17:07 timeout   3600.1s sharpsat-td grid10x10-2-truck1-p7-9-obs25.txt
+23:25:19 timeout   3602.0s mc-sat      grid10x10-2-truck1-p9-10-obs25.txt
+23:25:25 timeout   3602.0s sharpsat-td grid10x10-2-truck1-p9-10-obs25.txt
+23:38:00 timeout   3602.0s mc-sat      grid10x10-2-truck1-p9-7-obs25.txt
+23:40:36 timeout   3602.0s sharpsat-td grid10x10-2-truck1-p9-7-obs25.txt
+23:48:48 timeout   3600.1s mc-sat      grid10x10-2-truck1-p9-8-obs25.txt
+23:50:38 timeout   3600.1s sharpsat-td grid10x10-2-truck1-p9-8-obs25.txt
+00:00:51 timeout   3601.8s mc-sat      grid10x10-3-truck1-p10-3-obs25.txt
+00:01:13 timeout   3601.8s sharpsat-td grid10x10-3-truck1-p10-3-obs25.txt
+00:10:06 timeout   3601.8s mc-sat      grid10x10-3-truck1-p5-9-obs25.txt
+00:10:34 timeout   3601.8s sharpsat-td grid10x10-3-truck1-p5-9-obs25.txt
+00:16:38 timeout   3600.1s mc-sat      grid10x10-3-truck1-p7-9-obs25.txt
+00:17:10 timeout   3600.1s sharpsat-td grid10x10-3-truck1-p7-9-obs25.txt
+00:25:22 timeout   3600.2s mc-sat      grid10x10-3-truck1-p8-5-obs25.txt
+00:25:28 timeout   3600.2s sharpsat-td grid10x10-3-truck1-p8-5-obs25.txt
+00:38:04 timeout   3600.2s mc-sat      grid10x10-3-truck1-p8-7-obs25.txt
+00:40:41 timeout   3602.0s sharpsat-td grid10x10-3-truck1-p8-7-obs25.txt
+00:48:53 timeout   3602.0s mc-sat      grid10x10-3-truck1-p8-8-obs25.txt
+00:50:43 timeout   3602.1s sharpsat-td grid10x10-3-truck1-p8-8-obs25.txt
+01:00:54 timeout   3600.2s mc-sat      grid10x10-3-truck1-p9-5-obs25.txt
+01:01:16 timeout   3600.2s sharpsat-td grid10x10-3-truck1-p9-5-obs25.txt
+01:10:09 timeout   3600.3s mc-sat      grid10x10-3-truck1-p9-7-obs25.txt
+01:10:37 timeout   3600.4s sharpsat-td grid10x10-3-truck1-p9-7-obs25.txt
+01:16:43 timeout   3602.0s mc-sat      grid10x10-3-truck1-p9-9-obs25.txt
+01:17:15 timeout   3602.1s sharpsat-td grid10x10-3-truck1-p9-9-obs25.txt
+01:25:27 timeout   3602.0s mc-sat      grid10x10-4-truck1-p10-4-obs25.txt
+01:25:33 timeout   3602.1s sharpsat-td grid10x10-4-truck1-p10-4-obs25.txt
+01:38:09 timeout   3602.0s mc-sat      grid10x10-4-truck1-p10-9-obs25.txt
+01:40:46 timeout   3602.1s sharpsat-td grid10x10-4-truck1-p10-9-obs25.txt
+01:48:58 timeout   3601.9s mc-sat      grid10x10-4-truck1-p4-10-obs25.txt
+01:50:48 timeout   3602.0s sharpsat-td grid10x10-4-truck1-p4-10-obs25.txt
+02:00:59 timeout   3601.9s mc-sat      grid10x10-4-truck1-p8-10-obs25.txt
+02:01:21 timeout   3601.9s sharpsat-td grid10x10-4-truck1-p8-10-obs25.txt
+02:10:14 timeout   3601.9s mc-sat      grid10x10-4-truck1-p8-5-obs25.txt
+02:10:42 timeout   3601.9s sharpsat-td grid10x10-4-truck1-p8-5-obs25.txt
+02:15:45 ok         885.8s max-term    grid10x10-1-truck1-p10-3-obs50.txt  score=0.12
+02:16:46 timeout   3600.2s mc-sat      grid10x10-4-truck1-p8-6-obs25.txt
+02:17:18 timeout   3600.3s sharpsat-td grid10x10-4-truck1-p8-6-obs25.txt
+02:25:31 timeout   3600.3s mc-sat      grid10x10-4-truck1-p8-7-obs25.txt
+02:25:36 timeout   3600.3s sharpsat-td grid10x10-4-truck1-p8-7-obs25.txt
+02:25:49 ok         906.4s max-term    grid10x10-1-truck1-p10-4-obs50.txt  score=0.12
+02:33:40 ok         979.7s max-term    grid10x10-1-truck1-p10-5-obs50.txt  score=0.12
+02:38:08 ok         737.2s max-term    grid10x10-1-truck1-p10-9-obs50.txt  score=0.12
+02:38:14 timeout   3601.8s mc-sat      grid10x10-4-truck1-p9-4-obs25.txt
+02:40:51 timeout   3601.8s sharpsat-td grid10x10-4-truck1-p9-4-obs25.txt
+02:49:03 timeout   3601.8s mc-sat      grid10x10-4-truck1-p9-5-obs25.txt
+02:50:53 timeout   3601.8s sharpsat-td grid10x10-4-truck1-p9-5-obs25.txt
+02:51:47 ok         812.5s max-term    grid10x10-1-truck1-p5-8-obs50.txt  score=0.20
+03:01:25 timeout   3600.7s mc-sat      grid10x10-1-truck1-p10-3-obs50.txt
+03:03:48 ok         775.2s max-term    grid10x10-1-truck1-p8-7-obs50.txt  score=0.20
+03:10:18 timeout   3601.1s sharpsat-td grid10x10-1-truck1-p10-3-obs50.txt
+03:15:49 timeout   3600.7s mc-sat      grid10x10-1-truck1-p10-4-obs50.txt
+03:16:50 timeout   3600.6s sharpsat-td grid10x10-1-truck1-p10-4-obs50.txt
+03:17:58 ok         848.4s max-term    grid10x10-1-truck1-p8-9-obs50.txt  score=0.33
+03:25:35 timeout   3601.5s mc-sat      grid10x10-1-truck1-p10-5-obs50.txt
+03:25:41 timeout   3601.4s sharpsat-td grid10x10-1-truck1-p10-5-obs50.txt
+03:31:41 ok         889.7s max-term    grid10x10-1-truck1-p9-4-obs50.txt  score=0.12
+03:33:43 timeout   3600.5s mc-sat      grid10x10-1-truck1-p10-9-obs50.txt
+03:38:13 timeout   3601.5s sharpsat-td grid10x10-1-truck1-p10-9-obs50.txt
+03:39:15 ok         812.6s max-term    grid10x10-1-truck1-p9-6-obs50.txt  score=0.17
+03:40:54 timeout   3600.4s mc-sat      grid10x10-1-truck1-p5-8-obs50.txt
+03:49:06 timeout   3600.4s sharpsat-td grid10x10-1-truck1-p5-8-obs50.txt
+03:50:45 ok         751.9s max-term    grid10x10-2-truck1-p10-3-obs50.txt  score=0.12
+03:51:50 timeout   3600.5s mc-sat      grid10x10-1-truck1-p8-7-obs50.txt
+04:01:05 ok         717.8s max-term    grid10x10-2-truck1-p10-5-obs50.txt  score=0.12
+04:01:29 timeout   3600.9s sharpsat-td grid10x10-1-truck1-p8-7-obs50.txt
+04:10:22 timeout   3600.4s mc-sat      grid10x10-1-truck1-p8-9-obs50.txt
+04:13:57 ok         771.6s max-term    grid10x10-2-truck1-p3-10-obs50.txt  score=0.14
+04:15:53 timeout   3600.9s sharpsat-td grid10x10-1-truck1-p8-9-obs50.txt
+04:18:01 timeout   3600.3s mc-sat      grid10x10-1-truck1-p9-4-obs50.txt
+04:25:39 timeout   3600.3s sharpsat-td grid10x10-1-truck1-p9-4-obs50.txt
+04:25:39 ok         700.3s max-term    grid10x10-2-truck1-p6-10-obs50.txt  score=0.14
+04:31:45 timeout   3600.3s mc-sat      grid10x10-1-truck1-p9-6-obs50.txt
+04:33:47 timeout   3600.3s sharpsat-td grid10x10-1-truck1-p9-6-obs50.txt
+04:37:28 ok         708.3s max-term    grid10x10-2-truck1-p7-8-obs50.txt  score=0.14
+04:39:18 timeout   3600.3s mc-sat      grid10x10-2-truck1-p10-3-obs50.txt
+04:40:58 timeout   3600.2s sharpsat-td grid10x10-2-truck1-p10-3-obs50.txt
+04:44:31 ok         642.4s max-term    grid10x10-2-truck1-p7-9-obs50.txt  score=0.14
+04:50:49 timeout   3600.7s mc-sat      grid10x10-2-truck1-p10-5-obs50.txt
+04:51:39 ok         640.3s max-term    grid10x10-2-truck1-p9-10-obs50.txt  score=0.20
+04:51:54 timeout   3601.2s sharpsat-td grid10x10-2-truck1-p10-5-obs50.txt
+05:01:32 timeout   3600.7s mc-sat      grid10x10-2-truck1-p3-10-obs50.txt
+05:03:11 ok         691.7s max-term    grid10x10-2-truck1-p9-7-obs50.txt  score=0.14
+05:10:26 timeout   3601.1s sharpsat-td grid10x10-2-truck1-p3-10-obs50.txt
+05:14:30 ok         677.5s max-term    grid10x10-2-truck1-p9-8-obs50.txt  score=0.17
+05:15:57 timeout   3601.2s mc-sat      grid10x10-2-truck1-p6-10-obs50.txt
+05:18:06 timeout   3601.2s sharpsat-td grid10x10-2-truck1-p6-10-obs50.txt
+05:24:47 ok         527.7s max-term    grid10x10-3-truck1-p10-3-obs50.txt  score=0.11
+05:25:44 timeout   3601.3s mc-sat      grid10x10-2-truck1-p7-8-obs50.txt
+05:31:49 timeout   3601.3s sharpsat-td grid10x10-2-truck1-p7-8-obs50.txt
+05:35:22 ok         576.6s max-term    grid10x10-3-truck1-p5-9-obs50.txt  score=0.11
+05:37:32 timeout   3601.3s mc-sat      grid10x10-2-truck1-p7-9-obs50.txt
+05:39:22 timeout   3601.2s sharpsat-td grid10x10-2-truck1-p7-9-obs50.txt
+05:44:34 timeout   3600.2s mc-sat      grid10x10-2-truck1-p9-10-obs50.txt
+05:45:36 ok         483.4s max-term    grid10x10-3-truck1-p7-9-obs50.txt  score=0.25
+05:50:53 timeout   3600.6s sharpsat-td grid10x10-2-truck1-p9-10-obs50.txt
+05:52:00 timeout   3602.1s mc-sat      grid10x10-2-truck1-p9-7-obs50.txt
+05:55:47 ok         609.4s max-term    grid10x10-3-truck1-p8-5-obs50.txt  score=0.12
+06:01:36 timeout   3600.3s sharpsat-td grid10x10-2-truck1-p9-7-obs50.txt
+06:04:38 ok         530.5s max-term    grid10x10-3-truck1-p8-7-obs50.txt  score=0.17
+06:10:29 timeout   3600.1s mc-sat      grid10x10-2-truck1-p9-8-obs50.txt
+06:14:34 timeout   3601.0s sharpsat-td grid10x10-2-truck1-p9-8-obs50.txt
+06:18:10 timeout   3601.3s mc-sat      grid10x10-3-truck1-p10-3-obs50.txt
+06:19:18 ok         528.2s max-term    grid10x10-3-truck1-p8-8-obs50.txt  score=0.17
+06:24:50 timeout   3600.6s sharpsat-td grid10x10-3-truck1-p10-3-obs50.txt
+06:28:48 ok         568.2s max-term    grid10x10-3-truck1-p9-5-obs50.txt  score=0.12
+06:31:53 timeout   3601.3s mc-sat      grid10x10-3-truck1-p5-9-obs50.txt
+06:35:25 timeout   3600.1s sharpsat-td grid10x10-3-truck1-p5-9-obs50.txt
+06:39:26 timeout   3600.2s mc-sat      grid10x10-3-truck1-p7-9-obs50.txt
+06:40:29 ok         515.7s max-term    grid10x10-3-truck1-p9-7-obs50.txt  score=0.17
+06:44:38 timeout   3600.5s sharpsat-td grid10x10-3-truck1-p7-9-obs50.txt
+06:48:35 ok         485.0s max-term    grid10x10-3-truck1-p9-9-obs50.txt  score=0.33
+06:50:56 timeout   3600.1s mc-sat      grid10x10-3-truck1-p8-5-obs50.txt
+06:52:05 timeout   3602.0s sharpsat-td grid10x10-3-truck1-p8-5-obs50.txt
+07:01:40 timeout   3600.9s mc-sat      grid10x10-3-truck1-p8-7-obs50.txt
+07:04:43 timeout   3601.8s sharpsat-td grid10x10-3-truck1-p8-7-obs50.txt
+07:07:43 ok        1006.3s max-term    grid10x10-4-truck1-p10-4-obs50.txt  score=0.12
+07:14:37 timeout   3600.3s mc-sat      grid10x10-3-truck1-p8-8-obs50.txt
+07:18:13 timeout   3600.2s sharpsat-td grid10x10-3-truck1-p8-8-obs50.txt
+07:18:44 ok         839.3s max-term    grid10x10-4-truck1-p10-9-obs50.txt  score=0.12
+07:24:56 timeout   3601.9s mc-sat      grid10x10-3-truck1-p9-5-obs50.txt
+07:28:52 timeout   3600.9s sharpsat-td grid10x10-3-truck1-p9-5-obs50.txt
+07:31:30 ok         794.5s max-term    grid10x10-4-truck1-p4-10-obs50.txt  score=0.25
+07:35:30 timeout   3601.7s mc-sat      grid10x10-3-truck1-p9-7-obs50.txt
+07:39:30 timeout   3601.8s sharpsat-td grid10x10-3-truck1-p9-7-obs50.txt
+07:44:37 ok         945.0s max-term    grid10x10-4-truck1-p8-10-obs50.txt  score=0.20
+07:44:43 timeout   3601.9s mc-sat      grid10x10-3-truck1-p9-9-obs50.txt
+07:48:39 timeout   3601.0s sharpsat-td grid10x10-3-truck1-p9-9-obs50.txt
+07:52:09 timeout   3601.5s mc-sat      grid10x10-4-truck1-p10-4-obs50.txt
+07:54:02 ok         870.9s max-term    grid10x10-4-truck1-p8-5-obs50.txt  score=0.12
+08:01:43 timeout   3600.1s sharpsat-td grid10x10-4-truck1-p10-4-obs50.txt
+08:04:49 ok         969.1s max-term    grid10x10-4-truck1-p8-6-obs50.txt  score=0.14
+08:07:48 timeout   3602.1s mc-sat      grid10x10-4-truck1-p10-9-obs50.txt
+08:14:42 timeout   3602.1s sharpsat-td grid10x10-4-truck1-p10-9-obs50.txt
+08:17:10 ok         925.1s max-term    grid10x10-4-truck1-p8-7-obs50.txt  score=0.20
+08:18:48 timeout   3600.1s mc-sat      grid10x10-4-truck1-p4-10-obs50.txt
+08:24:59 timeout   3600.1s sharpsat-td grid10x10-4-truck1-p4-10-obs50.txt
+08:29:43 ok         898.5s max-term    grid10x10-4-truck1-p9-4-obs50.txt  score=0.11
+08:31:33 timeout   3600.1s mc-sat      grid10x10-4-truck1-p8-10-obs50.txt
+08:35:33 timeout   3600.1s sharpsat-td grid10x10-4-truck1-p8-10-obs50.txt
+08:40:22 ok         921.9s max-term    grid10x10-4-truck1-p9-5-obs50.txt  score=0.12
+08:44:41 timeout   3600.2s mc-sat      grid10x10-4-truck1-p8-5-obs50.txt
+08:44:46 timeout   3600.2s sharpsat-td grid10x10-4-truck1-p8-5-obs50.txt
+08:48:46 ok         791.5s max-term    grid10x10-1-truck1-p10-3-obs75.txt  score=0.12
+08:52:14 timeout   3601.2s mc-sat      grid10x10-4-truck1-p8-6-obs50.txt
+08:54:05 timeout   3600.3s sharpsat-td grid10x10-4-truck1-p8-6-obs50.txt
+08:55:56 ok         669.8s max-term    grid10x10-1-truck1-p10-4-obs75.txt  score=0.12
+09:04:53 timeout   3600.3s mc-sat      grid10x10-4-truck1-p8-7-obs50.txt
+09:06:23 ok         736.9s max-term    grid10x10-1-truck1-p10-5-obs75.txt  score=0.14
+09:07:52 timeout   3600.9s sharpsat-td grid10x10-4-truck1-p8-7-obs50.txt
+09:17:13 timeout   3600.4s mc-sat      grid10x10-4-truck1-p9-4-obs50.txt
+09:18:51 timeout   3600.4s sharpsat-td grid10x10-4-truck1-p9-4-obs50.txt
+09:19:22 ok         777.3s max-term    grid10x10-1-truck1-p10-9-obs75.txt  score=0.50
+09:29:46 timeout   3600.3s mc-sat      grid10x10-4-truck1-p9-5-obs50.txt
+09:31:19 ok         746.3s max-term    grid10x10-1-truck1-p5-8-obs75.txt  score=0.33
+09:31:37 timeout   3600.9s sharpsat-td grid10x10-4-truck1-p9-5-obs50.txt
+09:40:25 timeout   3600.5s mc-sat      grid10x10-1-truck1-p10-3-obs75.txt
+09:44:44 timeout   3600.5s sharpsat-td grid10x10-1-truck1-p10-3-obs75.txt
+09:45:09 ok         829.5s max-term    grid10x10-1-truck1-p8-7-obs75.txt  score=0.25
+09:48:49 timeout   3600.4s mc-sat      grid10x10-1-truck1-p10-4-obs75.txt
+09:52:17 timeout   3600.4s sharpsat-td grid10x10-1-truck1-p10-4-obs75.txt
+09:56:01 timeout   3602.0s mc-sat      grid10x10-1-truck1-p10-5-obs75.txt
+09:58:51 ok         845.3s max-term    grid10x10-1-truck1-p8-9-obs75.txt  score=0.50
+10:04:56 timeout   3600.4s sharpsat-td grid10x10-1-truck1-p10-5-obs75.txt
+10:06:41 ok         862.3s max-term    grid10x10-1-truck1-p9-4-obs75.txt  score=0.14
+10:07:56 timeout   3600.3s mc-sat      grid10x10-1-truck1-p10-9-obs75.txt
+10:16:41 ok         704.6s max-term    grid10x10-1-truck1-p9-6-obs75.txt  score=0.20
+10:17:17 timeout   3600.7s sharpsat-td grid10x10-1-truck1-p10-9-obs75.txt
+10:19:25 timeout   3600.1s mc-sat      grid10x10-1-truck1-p5-8-obs75.txt
+10:26:33 ok         591.2s max-term    grid10x10-2-truck1-p10-3-obs75.txt  score=0.20
+10:29:50 timeout   3600.6s sharpsat-td grid10x10-1-truck1-p5-8-obs75.txt
+10:31:40 timeout   3600.0s mc-sat      grid10x10-1-truck1-p8-7-obs75.txt
+10:36:45 ok         610.8s max-term    grid10x10-2-truck1-p10-5-obs75.txt  score=0.25
+10:40:29 timeout   3600.3s sharpsat-td grid10x10-1-truck1-p8-7-obs75.txt
+10:45:14 timeout   3601.8s mc-sat      grid10x10-1-truck1-p8-9-obs75.txt
+10:47:48 ok         662.5s max-term    grid10x10-2-truck1-p3-10-obs75.txt  score=0.17
+10:48:53 timeout   3600.2s sharpsat-td grid10x10-1-truck1-p8-9-obs75.txt
+10:56:05 timeout   3600.5s mc-sat      grid10x10-1-truck1-p9-4-obs75.txt
+10:57:09 ok         559.1s max-term    grid10x10-2-truck1-p6-10-obs75.txt  score=0.33
+10:58:56 timeout   3602.1s sharpsat-td grid10x10-1-truck1-p9-4-obs75.txt
+11:06:45 timeout   3601.4s mc-sat      grid10x10-1-truck1-p9-6-obs75.txt
+11:08:00 timeout   3601.5s sharpsat-td grid10x10-1-truck1-p9-6-obs75.txt
+11:08:05 ok         655.9s max-term    grid10x10-2-truck1-p7-8-obs75.txt  score=0.17
+11:17:22 timeout   3601.8s mc-sat      grid10x10-2-truck1-p10-3-obs75.txt
+11:18:55 ok         653.1s max-term    grid10x10-2-truck1-p7-9-obs75.txt  score=0.33
+11:19:29 timeout   3600.3s sharpsat-td grid10x10-2-truck1-p10-3-obs75.txt
+11:29:03 ok         607.4s max-term    grid10x10-2-truck1-p9-10-obs75.txt  score=0.33
+11:29:54 timeout   3600.5s mc-sat      grid10x10-2-truck1-p10-5-obs75.txt
+11:31:43 timeout   3600.5s sharpsat-td grid10x10-2-truck1-p10-5-obs75.txt
+11:40:10 ok         615.3s max-term    grid10x10-2-truck1-p9-7-obs75.txt  score=0.17
+11:40:32 timeout   3600.5s mc-sat      grid10x10-2-truck1-p3-10-obs75.txt
+11:45:18 timeout   3600.5s sharpsat-td grid10x10-2-truck1-p3-10-obs75.txt
+11:48:58 timeout   3602.0s mc-sat      grid10x10-2-truck1-p6-10-obs75.txt
+11:51:54 ok         681.4s max-term    grid10x10-2-truck1-p9-8-obs75.txt  score=0.20
+11:56:08 timeout   3600.5s sharpsat-td grid10x10-2-truck1-p6-10-obs75.txt
+11:59:01 timeout   3601.9s mc-sat      grid10x10-2-truck1-p7-8-obs75.txt
+11:59:47 ok         471.7s max-term    grid10x10-3-truck1-p10-3-obs75.txt  score=0.14
+12:06:49 timeout   3600.5s sharpsat-td grid10x10-2-truck1-p7-8-obs75.txt
+12:08:08 timeout   3600.0s mc-sat      grid10x10-2-truck1-p7-9-obs75.txt
+12:08:15 ok         506.1s max-term    grid10x10-3-truck1-p5-9-obs75.txt  score=0.17
+12:16:33 ok         497.4s max-term    grid10x10-3-truck1-p7-9-obs75.txt  score=0.33
+12:17:26 timeout   3600.8s sharpsat-td grid10x10-2-truck1-p7-9-obs75.txt
+12:19:32 timeout   3600.2s mc-sat      grid10x10-2-truck1-p9-10-obs75.txt
+12:27:00 ok         446.6s max-term    grid10x10-3-truck1-p8-5-obs75.txt  score=0.14
+12:29:08 timeout   3601.7s sharpsat-td grid10x10-2-truck1-p9-10-obs75.txt
+12:31:47 timeout   3600.1s mc-sat      grid10x10-2-truck1-p9-7-obs75.txt
+12:40:14 timeout   3601.1s sharpsat-td grid10x10-2-truck1-p9-7-obs75.txt
+12:40:17 ok         509.9s max-term    grid10x10-3-truck1-p8-7-obs75.txt  score=0.17
+12:45:23 timeout   3602.1s mc-sat      grid10x10-2-truck1-p9-8-obs75.txt
+12:49:03 timeout   3602.0s sharpsat-td grid10x10-2-truck1-p9-8-obs75.txt
+12:53:33 ok         488.8s max-term    grid10x10-3-truck1-p8-8-obs75.txt  score=0.20
+12:56:13 timeout   3601.9s mc-sat      grid10x10-3-truck1-p10-3-obs75.txt
+12:59:06 timeout   3601.9s sharpsat-td grid10x10-3-truck1-p10-3-obs75.txt
+13:04:42 ok         508.0s max-term    grid10x10-3-truck1-p9-5-obs75.txt  score=0.14
+13:06:54 timeout   3601.9s mc-sat      grid10x10-3-truck1-p5-9-obs75.txt
+13:08:13 timeout   3601.9s sharpsat-td grid10x10-3-truck1-p5-9-obs75.txt
+13:14:29 ok         454.8s max-term    grid10x10-3-truck1-p9-7-obs75.txt  score=0.20
+13:16:38 timeout   3601.1s mc-sat      grid10x10-3-truck1-p7-9-obs75.txt
+13:17:30 timeout   3601.1s sharpsat-td grid10x10-3-truck1-p7-9-obs75.txt
+13:25:25 ok         526.0s max-term    grid10x10-3-truck1-p9-9-obs75.txt  score=0.33
+13:27:04 timeout   3601.5s mc-sat      grid10x10-3-truck1-p8-5-obs75.txt
+13:29:13 timeout   3601.5s sharpsat-td grid10x10-3-truck1-p8-5-obs75.txt
+13:40:18 timeout   3600.2s mc-sat      grid10x10-3-truck1-p8-7-obs75.txt
+13:40:21 timeout   3600.8s sharpsat-td grid10x10-3-truck1-p8-7-obs75.txt
+13:42:00 ok         894.3s max-term    grid10x10-4-truck1-p10-4-obs75.txt  score=0.12
+13:49:06 timeout   3600.2s mc-sat      grid10x10-3-truck1-p8-8-obs75.txt
+13:53:37 timeout   3601.5s sharpsat-td grid10x10-3-truck1-p8-8-obs75.txt
+13:54:33 ok         849.4s max-term    grid10x10-4-truck1-p10-9-obs75.txt  score=1.00
+13:59:10 timeout   3600.6s mc-sat      grid10x10-3-truck1-p9-5-obs75.txt
+14:04:47 timeout   3601.7s sharpsat-td grid10x10-3-truck1-p9-5-obs75.txt
+14:05:50 ok         732.3s max-term    grid10x10-4-truck1-p4-10-obs75.txt  score=0.33
+14:08:17 timeout   3600.7s mc-sat      grid10x10-3-truck1-p9-7-obs75.txt
+14:14:34 timeout   3601.7s sharpsat-td grid10x10-3-truck1-p9-7-obs75.txt
+14:17:33 timeout   3600.1s mc-sat      grid10x10-3-truck1-p9-9-obs75.txt
+14:19:59 ok         911.7s max-term    grid10x10-4-truck1-p8-10-obs75.txt  score=0.33
+14:25:29 timeout   3601.2s sharpsat-td grid10x10-3-truck1-p9-9-obs75.txt
+14:29:10 ok         874.5s max-term    grid10x10-4-truck1-p8-5-obs75.txt  score=0.12
+14:29:16 timeout   3600.1s mc-sat      grid10x10-4-truck1-p10-4-obs75.txt
+14:38:38 ok         788.0s max-term    grid10x10-4-truck1-p8-6-obs75.txt  score=0.17
+14:40:25 timeout   3601.3s sharpsat-td grid10x10-4-truck1-p10-4-obs75.txt
+14:42:05 timeout   3601.8s mc-sat      grid10x10-4-truck1-p10-9-obs75.txt
+14:49:11 timeout   3601.9s sharpsat-td grid10x10-4-truck1-p10-9-obs75.txt
+14:52:19 ok         820.4s max-term    grid10x10-4-truck1-p8-7-obs75.txt  score=0.33
+14:54:38 timeout   3601.7s mc-sat      grid10x10-4-truck1-p4-10-obs75.txt
+14:59:15 timeout   3601.7s sharpsat-td grid10x10-4-truck1-p4-10-obs75.txt
+15:01:45 ok         752.6s max-term    grid10x10-4-truck1-p9-4-obs75.txt  score=0.12
+15:05:54 timeout   3600.5s mc-sat      grid10x10-4-truck1-p8-10-obs75.txt
+15:08:21 timeout   3600.6s sharpsat-td grid10x10-4-truck1-p8-10-obs75.txt
+15:12:57 ok         820.2s max-term    grid10x10-4-truck1-p9-5-obs75.txt  score=0.12
+15:17:38 timeout   3601.4s mc-sat      grid10x10-4-truck1-p8-5-obs75.txt
+15:20:02 timeout   3600.5s sharpsat-td grid10x10-4-truck1-p8-5-obs75.txt
+15:29:13 timeout   3600.3s mc-sat      grid10x10-4-truck1-p8-6-obs75.txt
+15:29:19 timeout   3600.3s sharpsat-td grid10x10-4-truck1-p8-6-obs75.txt
+15:40:28 timeout   3600.1s mc-sat      grid10x10-4-truck1-p8-7-obs75.txt
+15:42:08 timeout   3600.1s sharpsat-td grid10x10-4-truck1-p8-7-obs75.txt
+15:52:24 timeout   3601.7s mc-sat      grid10x10-4-truck1-p9-4-obs75.txt
+15:54:42 timeout   3601.7s sharpsat-td grid10x10-4-truck1-p9-4-obs75.txt
+16:01:49 timeout   3600.4s mc-sat      grid10x10-4-truck1-p9-5-obs75.txt
+16:05:57 timeout   3600.1s sharpsat-td grid10x10-4-truck1-p9-5-obs75.txt
+16:08:24 timeout   3600.1s mc-sat      grid10x10-1-truck1-p10-3-obs100.txt
+16:13:01 timeout   3601.2s sharpsat-td grid10x10-1-truck1-p10-3-obs100.txt
+16:17:42 timeout   3601.2s mc-sat      grid10x10-1-truck1-p10-4-obs100.txt
+16:20:07 timeout   3601.1s sharpsat-td grid10x10-1-truck1-p10-4-obs100.txt
+16:29:17 timeout   3600.6s mc-sat      grid10x10-1-truck1-p10-5-obs100.txt
+16:29:23 timeout   3600.6s sharpsat-td grid10x10-1-truck1-p10-5-obs100.txt
