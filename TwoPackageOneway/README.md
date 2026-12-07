@@ -39,7 +39,9 @@ goals/
   <goal>.answer             the plan the evidence was cut from (EvalMaxSAT's, else tt's)
 evidence/
   <problem>-none.txt        no observations: (and)
-  <goal>-obs25.txt          the first 25% of the plan's actions (rounded up), pinned
+  <goal>-obs25.txt          the first 25% of the plan's actions (rounded up), pinned;
+  <goal>-obs50.txt          likewise -obs50 and -obs75 with 50% and 75%
+  <goal>-obs75.txt
   <goal>-obs100.txt         all of the plan's actions, pinned
 recognition/<problem>.pddl  the goal as one disjunction of the hypotheses; its header
                             lists them, their shortest horizons, and the
@@ -60,10 +62,10 @@ goal's.
 ## Results
 
 Full tables: [tables.md](tables.md).  Every limit below is wall-clock time
-for the whole run; when a run of some kind failed by timeout or memory at a
-size, that kind of run was stopped there for that size and every larger one
-("killed" in the tables).  Accuracy scores a run 1/k when the true hypothesis
-ties with k − 1 others for the highest posterior.
+for the whole run.  Planning and d4 ran under the stop rule: when a run of
+some kind failed by timeout or memory at a size, that kind of run was stopped
+there for that size and every larger one.  Accuracy scores a run 1/k when the
+true hypothesis ties with k − 1 others for the highest posterior.
 
 **Planning** (30 minutes per solver run).  Every goal at every size was
 planned by tt-open-wbo-inc, and EvalMaxSAT proved every plan optimal; tt's
@@ -89,19 +91,27 @@ equals the cheapest goal plan within H0..H0+4 — all 20 problems pass.  Plans:
 `gridNxN-K-tt.answer`, `gridNxN-K-eval.answer`; records:
 `results/originals.jsonl`.
 
-**Recognition** (30 minutes per run).
+**Recognition** (none, 25%, 50%, 75% and 100% evidence).  Recognition was
+first run under the stop rule at 30 minutes per run; every run that did not
+finish, other than `error` and `nomix`, was then run again with no stop rule
+at 1 hour per run.  The tables' captions give both limits.
 
 - **max-term** solved every run at every size (mean 10 s at 3×3, 330–380 s
-  at 7×7).  With 25% of the plan observed its accuracy is 0.39–0.50 (chance
-  0.25), mean posterior of the true goal 0.38–0.48; with the whole plan,
-  accuracy 1.0 and mean posterior ≥ 0.981.
-- **SharpSAT-TD** solved all of 3×3 (accuracy 0.375 at 25%, 1.0 at 100%;
-  mean posterior 0.48 and 0.998).  At 4×4 it timed out on one
-  evidence-free problem, so it stopped there.
-- **MC-SAT** often failed to mix (status `nomix`: the chain froze, which is a
-  failed estimate, not a timeout): at 3×3, 15 of 36 runs; at 4×4, 21 of 36.
-  Where it did mix with the whole plan observed it agreed with the exact
-  methods.  It timed out at 5×5 and stopped there.
+  at 7×7).  Its accuracy (chance 0.25) and mean posterior of the true goal
+  rise with the evidence: 0.39–0.50 and 0.38–0.48 with 25% of the plan,
+  0.47–0.53 and 0.45–0.52 with 50%, 0.78–0.84 and 0.73–0.81 with 75%, and
+  1.0 and at least 0.981 with the whole plan.
+- **SharpSAT-TD** solved all of 3×3, then whole problems or none of them:
+  three of four problems at 4×4 and at 5×5 (51 of 68 runs each), none at
+  6×6 and two at 7×7 (34 runs).  The rest timed out at 1 hour.  With the
+  whole plan it put the true goal first every time it finished.
+- **MC-SAT** often failed to mix (status `nomix`: the chain froze, so the
+  estimate is unusable): 30 of 68 runs at 3×3, 45 of 68 at 4×4 and 28 of 68
+  at 5×5, where 9 more timed out; from 6×6 on every run timed out.  Where
+  both it and SharpSAT-TD finished, its posterior of the true goal differed
+  from the exact one by more than 0.1 on 31 of 72 evidence files (14 of
+  them a posterior of exactly 0 or 1), and every evidence-free posterior (8)
+  differed by more than 0.1.
 
 **d4** (2 hours per compilation).  Every theory through 6×6 compiled, and
 three of the four at 7×7; grid7x7-1 (the longest recognition horizon, 19)

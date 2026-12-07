@@ -33,7 +33,9 @@ goals/
   <goal>.answer             the plan the evidence was cut from (EvalMaxSAT's, else tt's)
 evidence/
   <problem>-none.txt        no observations: (and)
-  <goal>-obs25.txt          the first 25% of the plan's actions (rounded up), pinned
+  <goal>-obs25.txt          the first 25% of the plan's actions (rounded up), pinned;
+  <goal>-obs50.txt          likewise -obs50 and -obs75 with 50% and 75%
+  <goal>-obs75.txt
   <goal>-obs100.txt         all of the plan's actions, pinned
 recognition/<problem>.pddl  the goal as one disjunction of the hypotheses; its header
                             lists them, their shortest horizons, and the
@@ -52,11 +54,13 @@ goal's.
 
 ## Results
 
-Full tables: [tables.md](tables.md).  Every limit below is wall-clock time;
-when a run of some kind failed by timeout or memory at a size, that kind of
-run was stopped there for that size and every larger one ("killed" in the
-tables).  Sizes run in parallel, so runs at larger sizes that had already
-finished when a stop came are kept.
+Full tables: [tables.md](tables.md).  Every limit below is wall-clock time.
+Planning and d4 ran under the stop rule: when a run of some kind failed by
+timeout or memory at a size, that kind of run was stopped there for that size
+and every larger one ("killed" in the tables).  Sizes run in parallel, so runs
+at larger sizes that had already finished when a stop came are kept.
+Accuracy scores a run 1/k when the true hypothesis ties with k − 1 others for
+the highest posterior.
 
 **Planning** (30 minutes per solver call).  tt-open-wbo-inc planned every
 goal from 6×6 to 8×8.  The 30 minutes bound each call of the solver, one per
@@ -94,11 +98,25 @@ grid10x10-1); each of the 17 proved optima with goal plans to compare equals
 the cheapest goal plan within H0..H0+4.  The 23 problems from grid10x10-2 on
 have no goal plans to check against.  No check failed.
 
-**Recognition** (30 minutes per run).  Every method stopped at 6×6, the
-smallest size.  With no evidence max-term finished three of the four
-problems (mean 1421 s) and timed out on the fourth, so its runs with evidence
-were killed; SharpSAT-TD and MC-SAT timed out on their first.  No run with
-evidence finished.
+**Recognition** (none, 25%, 50%, 75% and 100% evidence; the 14 problems
+whose goals were all planned: four each at 6×6, 7×7 and 8×8, and grid9x9-1
+and -2).  Recognition was first run under the stop rule at 30 minutes per
+run; every run that did not finish was then run again with no stop rule at
+1 hour per run.  The tables' captions give both limits.
+
+- **max-term** solved three of the four 6×6 problems (147 of 196 runs, 24–31
+  minutes each on average) and two at 7×7 (97 of 196: all of grid7x7-3 and all
+  but one 25% run of grid7x7-2, 33–39 minutes on average).  Every other run, and
+  every run at 8×8 and 9×9, timed out.
+- **SharpSAT-TD** and **MC-SAT** solved nothing at any size: every run timed
+  out, except one SharpSAT-TD run at 6×6 that ended on an internal assertion
+  of SharpSAT-TD's (status `error`).
+
+Chance is 1/12.  max-term's accuracy rises with the evidence: 0.31, 0.47,
+0.78 and 1.0 at 6×6 with 25, 50, 75 and 100% of the plan (mean P(true)
+0.27, 0.43, 0.74, 0.94), and 0.28, 0.42, 0.74 and 1.0 at 7×7 (0.24, 0.41,
+0.71, 0.94).  With the whole plan it put the true goal first, untied, every
+time it finished.
 
 **d4** (2 hours per compilation).  None of the four 6×6 theories compiled
 within 2 hours (peak memory 36–46 GB), so no larger size was tried.

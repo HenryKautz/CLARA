@@ -23,8 +23,9 @@ All five grid families are made by FiFO's `ppgen.sh` with `--style grid
 --airports 0 --airplanes 0 --handle-cost 1 --preferences none --domain
 clara-logistics`, four problems per size (`--seed 1`…`4`), and solved by the
 pipeline below: planning with tt-open-wbo-inc and EvalMaxSAT, recognition
-with max-term, SharpSAT-TD and MC-SAT (30 minutes per run), d4 compilation
-(2 hours).
+with max-term, SharpSAT-TD and MC-SAT given none, 25%, 50%, 75% or 100% of a
+plan's actions (30 minutes per run under the stop rule, then every run that
+did not finish again at 1 hour with no stop rule), d4 compilation (2 hours).
 
 The domain is FiFO's `clara-logistics`: `drive` costs `(drive-cost)`, `load`
 and `unload` cost `(handle-cost)` = 1 each, and there is no `transfer` action
@@ -44,21 +45,39 @@ No family removes roads (`--knockout`).  `--oneway 25` makes a quarter of the
 two-way roads one-way while keeping every place reachable.  Each problem's
 header lists every setting it was made with.
 
-**Where each method timed out** — the smallest size at which a run failed by
-timeout or memory, after which that method was stopped (— means it finished
-every size it was given; tt and EvalMaxSAT plan each hypothesis as a goal, 30
-minutes per solver call; recognition only runs on sizes that were planned):
+**Where planning and d4 stopped** — the smallest size at which a run failed
+by timeout or memory, after which that solver was stopped (— means it
+finished every size it was given; tt and EvalMaxSAT plan each hypothesis as
+a goal, 30 minutes per solver call):
 
-| Family | tt-open-wbo-inc | EvalMaxSAT | max-term | SharpSAT-TD | MC-SAT | d4 |
-|---|---|---|---|---|---|---|
-| SimpleGrid | — | — | — | 7×7 | 7×7 | 10×10 (1 of 4 compiled) |
-| TwoPackage | — | — | — | 4×4 | 4×4 | — |
-| TwoPackageOneway | — | — | — | 4×4 | 5×5 | 7×7 (3 of 4 compiled) |
-| ThreePackage | 6×6 | 6×6 | 5×5 | 5×5 | 5×5 | 6×6 |
-| FourPackage | 9×9 | 7×7 | 6×6 | 6×6 | 6×6 | 6×6 (none compiled) |
+| Family | tt-open-wbo-inc | EvalMaxSAT | d4 |
+|---|---|---|---|
+| SimpleGrid | — | — | 10×10 (1 of 4 compiled) |
+| TwoPackage | — | — | — |
+| TwoPackageOneway | — | — | 7×7 (3 of 4 compiled) |
+| ThreePackage | 6×6 | 6×6 | 6×6 |
+| FourPackage | 9×9 | 7×7 | 6×6 (none compiled) |
 
-MC-SAT also often failed to mix (a frozen chain, status `nomix`) on the sizes
-it did finish; the family READMEs give its counts.
+**Where recognition was solved** — every run on every size that was planned
+(SimpleGrid 3×3–10×10, TwoPackage and TwoPackageOneway 3×3–7×7, ThreePackage
+5×5 and one 6×6 problem, FourPackage 6×6–8×8 and two 9×9 problems), 1 hour
+per run, no stop rule.  Each cell gives the largest size up to which the
+method solved every run, then the runs it solved at the sizes above that
+(— : no size fully solved, so the share is of all its runs):
+
+| Family | max-term | SharpSAT-TD | MC-SAT |
+|---|---|---|---|
+| SimpleGrid | 10×10 (all) | 6×6; above: 99/496 (20%) | 4×4; above: 139/648 (21%) |
+| TwoPackage | 7×7 (all) | 3×3; above: 102/272 (38%) | —; 74/340 (22%) |
+| TwoPackageOneway | 7×7 (all) | 3×3; above: 136/272 (50%) | —; 92/340 (27%) |
+| ThreePackage | —; 92/165 (56%) | —; 66/165 (40%) | —; 0/165 |
+| FourPackage | —; 244/686 (36%) | —; 0/686 | —; 0/686 |
+
+SharpSAT-TD solves all of a problem's runs or none of them (one exception, a
+single timeout on SimpleGrid grid7x7-4), so its shares are whole problems;
+max-term mostly does too.  MC-SAT's unsolved runs include
+many where it failed to mix (a frozen chain, status `nomix`), not only
+timeouts; the family READMEs give its counts.
 
 **Original problems** (`scripts/plan-originals.py`, one Slurm job per family
 via `scripts/run-originals.sh`, no evidence).  Each top-level
@@ -137,18 +156,25 @@ Then, one Slurm job per family (`scripts/run-family.sh`):
    as one disjunction of the hypotheses, at the **recognition horizon**, the
    largest of their shortest horizons.
 2. **Evidence**, pinned to time steps: none (`evidence/<problem>-none.txt`),
-   the first 25% of the plan's actions, rounded up (`-obs25.txt`), and all of
-   them (`-obs100.txt`).  Counted in actions, not time steps.
+   the first 25%, 50% and 75% of the plan's actions, rounded up
+   (`-obs25.txt`, `-obs50.txt`, `-obs75.txt`), and all of them
+   (`-obs100.txt`).  Counted in actions, not time steps.
+   `scripts/write-evidence.py` writes every fraction from the chosen plans
+   and checks that existing files come out byte-identical.
 3. **`run-recognize.py`** — the posterior of the hypotheses only, by
    `recognize.sh` with `max-term` (EvalMaxSAT), `sharpsat-td` and `mc-sat`,
-   30 minutes per run.
+   30 minutes per run under the stop rule.  Then every run that did not
+   finish (other than `error`, and MC-SAT's `nomix`) was run again with
+   `--limit 3600 --no-stop-rule` (`scripts/run-rerun.sh`, one Slurm job per
+   family), so every recognition run had 1 hour and none was skipped.
 4. **`compile-d4.py`** — each problem's evidence-free recognition theory
    compiled by d4, 2 hours per problem; each circuit's count checked against
    SharpSAT-TD.
 
-**Stop rule**, for every solver and method separately: when a run fails by
-timeout or by running out of memory at some grid size, its other runs at that
-size are killed and nothing is run at that size or larger.
+**Stop rule**, for every solver and method separately, in planning, d4 and
+recognition's 30-minute pass: when a run fails by timeout or by running out
+of memory at some grid size, its other runs at that size are killed and
+nothing is run at that size or larger.
 
 d4 differs from the stop rule in one way: it finishes the size where a
 compilation first fails, then tries nothing larger.  Circuits from SimpleGrid
@@ -156,7 +182,8 @@ compilation first fails, then tries nothing larger.  Circuits from SimpleGrid
 count check did not finish in 30 minutes.  No check that finished disagreed.
 
 `python3 scripts/summarize.py --family F` writes the tables in each family's
-`tables.md`.  Where each method stopped is tabulated in
+`tables.md`, ending with summary tables for 25%, 50% and 75% evidence.
+Where planning and d4 stopped, and how far recognition got, are tabulated in
 [The datasets at a glance](#the-datasets-at-a-glance); details are in each
 family's README.
 

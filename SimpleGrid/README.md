@@ -31,7 +31,9 @@ goals/
   <goal>.answer             the plan the evidence was cut from (EvalMaxSAT's, else tt's)
 evidence/
   <problem>-none.txt        no observations: (and)
-  <goal>-obs25.txt          the first 25% of the plan's actions (rounded up), pinned
+  <goal>-obs25.txt          the first 25% of the plan's actions (rounded up), pinned;
+  <goal>-obs50.txt          likewise -obs50 and -obs75 with 50% and 75%
+  <goal>-obs75.txt
   <goal>-obs100.txt         all of the plan's actions, pinned
 recognition/<problem>.pddl  the goal as one disjunction of the hypotheses; its header
                             lists them, their shortest horizons, and the
@@ -52,10 +54,10 @@ that goal's.
 ## Results
 
 Full tables: [tables.md](tables.md).  Every limit below is wall-clock time
-for the whole run; when a run of some kind failed by timeout or memory at a
-size, that kind of run was stopped there for that size and every larger one
-("killed" in the tables).  Accuracy scores a run 1/k when the true hypothesis
-ties with k − 1 others for the highest posterior.
+for the whole run.  Planning and d4 ran under the stop rule: when a run of
+some kind failed by timeout or memory at a size, that kind of run was stopped
+there for that size and every larger one.  Accuracy scores a run 1/k when the
+true hypothesis ties with k − 1 others for the highest posterior.
 
 **Planning** (30 minutes per solver run).  Every goal at every size was
 planned by tt-open-wbo-inc in seconds, and EvalMaxSAT proved every plan
@@ -78,20 +80,27 @@ problem's goals, and every optimum equals the cheapest goal plan within
 H0..H0+4 — all 32 problems pass.  Plans: `gridNxN-K-tt.answer`,
 `gridNxN-K-eval.answer`; records: `results/originals.jsonl`.
 
-**Recognition** (30 minutes per run).
+**Recognition** (none, 25%, 50%, 75% and 100% evidence).  Recognition was
+first run under the stop rule at 30 minutes per run; every run that did not
+finish, other than `error` and `nomix`, was then run again with no stop rule
+at 1 hour per run.  The tables' captions give both limits.
 
-- **max-term** solved every run at every size (mean 6 s at 3×3, 700–970 s at
+- **max-term** solved every run at every size (mean 6 s at 3×3, 680–970 s at
   10×10).
-- **SharpSAT-TD** solved everything through 6×6.  At 7×7 it timed out on one
-  run with 25% evidence and stopped (5 runs with full evidence were killed).
-- **MC-SAT** failed to mix on many runs from 5×5 on (status `nomix`: the
-  chain froze, so the estimate is unusable; this is not a timeout, so it did
-  not stop MC-SAT), e.g. 24 of 44 runs at 6×6, each taking about 25 minutes.
-  At 7×7 it timed out on an evidence-free run and stopped.
+- **SharpSAT-TD** solved every run through 6×6 and 99 of 100 at 7×7 (one
+  run with 25% evidence timed out), and none from 8×8 on: 392 timed out at
+  1 hour, and 4 (8×8 and 9×9, 25% evidence) ended on an internal assertion
+  of SharpSAT-TD's (status `error`).
+- **MC-SAT** solved every run through 4×4.  From 5×5 on it often failed to
+  mix (status `nomix`: the chain froze, so the estimate is unusable): 15 of
+  68 runs at 5×5, 49 of 84 at 6×6 and 49 of 100 at 7×7, the ok runs taking
+  about 25 minutes at 6×6 and 50 at 7×7.  From 8×8 on every run timed out.
 
 With 25% of the plan observed no method does much better than chance: the
-observed prefix is compatible with most destinations.  Even the **whole
-plan** does not identify the goal: max-term's accuracy is 0.75 at 3×3,
+observed prefix is compatible with most destinations.  More evidence helps
+only slowly: max-term's mean P(true) at 10×10 is 0.12, 0.15, 0.22 and 0.43
+with 25, 50, 75 and 100% of the plan.  Even the **whole plan** does not
+identify the goal: max-term's accuracy is 0.75 at 3×3,
 falling to about 0.5 at 9×9 and 10×10 (chance 1/(N−1)).  Every run uses the
 problem's recognition horizon, the longest of its goals' shortest plans, and a
 hypothesis is scored at the final slice; after a shorter plan reaches its
